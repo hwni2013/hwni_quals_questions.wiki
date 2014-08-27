@@ -1,5 +1,7 @@
-Questions with Some Answer: 0/89
-Questions with a Complete Answer: 0/89
+- Questions with Some Answer: 0/89
+- Questions with a Complete Answer: 0/89
+
+Please read the [[Guidelines|guidelines]] before contributing.
 
 ### I. Sensation
 
