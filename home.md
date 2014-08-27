@@ -1,3 +1,6 @@
+Questions with Some Answer: 0/89
+Questions with a Complete Answer: 0/89
+
 ### I. Sensation
 
 - **1** [[Describe the signal transduction cascades for sensory detection of light, odors, and tastes in mammals.|1]]
