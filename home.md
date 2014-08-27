@@ -3,6 +3,11 @@
 
 Please read the [[Guidelines|guidelines]] before contributing.
 
+- <FONT COLOR="FF2400">RED</FONT> means no one has attempted an answer yet
+- <FONT COLOR="007FFF">BLUE</FONT> means there is a partial answer
+- <FONT COLOR="228B22">GREEN</FONT> means somebody signed off on a complete answer
+- items nested under a partial question are tasks that still need to be completed for that question
+
 ### I. Sensation
 
 - **1** [[Describe the signal transduction cascades for sensory detection of light, odors, and tastes in mammals.|1]]

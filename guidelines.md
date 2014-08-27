@@ -14,13 +14,21 @@
 - Answers should be such that they could be read aloud exactly as they are and constitute an acceptable answer to the question. This probably means they should consist of a few paragraphs.
 - When possible, provide citations to **specific pages or sections** of a textbook or review paper. This can be arduous, but its a big timesaver when you need to go back and get more detail about specific statement. See [[Q26|26]] for examples.
 - If you find a passage that hits the nail on the head without extraneous information, there's no reason not to paste it into the wiki directly (cited of course).
-- if you've only partially answered a question, add one or more lines that start with "TODO" to your answer that specify what is missing. Please adhere to this exactly since I'll be using a script that searches the Wiki for these lines. For example:
+- if you've only partially answered a question, add one or more lines that start with "TODO" to your answer that specify what is missing. Use only one line per item. Please adhere to this exactly since I'll be using a script that searches the Wiki for these lines. For example:
 
     ### Answer
     
     blah blah neuron blah synapse blah sensation blah god blah life blah purpose
 
     TODO: add detail to the description of the mechanism by which God intervenes in the brain to initiate neuronal firing
+
+- if you judge an answer to be complete, indicate this at the bottom with a line that starts with "COMPLETE" followed by your name or initials:
+
+    ### Answer
+
+    ...
+
+    COMPLETE: Sean Mackesey
 
 ## Reference Section
 
