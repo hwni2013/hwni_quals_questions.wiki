@@ -1,3 +1,1 @@
-[[Index|index]]
-
-Welcome to the hwni_quals_questions_wiki wiki!
+Welcome to the hwni_quals_questions wiki!
