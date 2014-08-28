@@ -7,8 +7,6 @@
 ### I. Sensation
 
 - **1**\* [[Describe the signal transduction cascades for sensory detection of light, odors, and tastes in mammals.|1]]
-- **10**\* [[What are the differences between the neural substrates of conscious versus unconscious processing of stimuli in the environment?|10]]
-- **11**\* [[What is Bayes' Rule? Explain how an aspect of perception can be expressed in terms of Bayes' Rule. (See: Wolpert & Ghahramani)|11]]
 - **2**\* [[What were the fundamental findings of Hubel & Wiesel, J. Physiol. 1962?|2]]
 - **3**\* [[How is the olfactory system organized? How do neural circuits for innate vs. learned olfactory behaviors differ?|3]]
 - **4**\* [[What principles determine which sensory inputs are over-represented (magnified) within sensory maps in the brain?|4]]
@@ -17,6 +15,8 @@
 - **7**\* [[Describe how spatial locations coded in a retinotopic coordinate system get transformed into representations based on patterns of muscle movements. What are the reference frames for spatial representations in area V1, lateral intraparietal (LIP) area, and M1?|7]]
 - **8**\* [[How do changes in the amount or statistics of sensory experience alter the topography of sensory maps in primary sensory cortex? Describe one example of this process in development and another example in adulthood.|8]]
 - **9**\* [[What is the problem of invariance in perception and what are some models for how it is solved in the brain?|9]]
+- **10**\* [[What are the differences between the neural substrates of conscious versus unconscious processing of stimuli in the environment?|10]]
+- **11**\* [[What is Bayes' Rule? Explain how an aspect of perception can be expressed in terms of Bayes' Rule. (See: Wolpert & Ghahramani)|11]]
 ### II. Control of Movement
 
 - **12**\* [[Describe the key cortical areas and subcortical structures of the motor system. Give an example of how these components contribute to the performance of a simple motor task such as reaching and how they contribute to the performance of a skilled action like playing the piano. |12]]
