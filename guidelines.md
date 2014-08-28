@@ -6,7 +6,7 @@
 
 - [Docs on Github wikis](https://help.github.com/articles/about-github-wikis). You can edit this Wiki either online in the GUI or you can work from a local git repository and push/pull updates.
 - Wiki pages should be written in [Markdown](http://daringfireball.net/projects/markdown/). This is a markup language that is very readable in plaintext form and compiles to HTML. If you read the top part of [this page](https://daringfireball.net/projects/markdown/basics) you should be good. You can look at the source of the current page or of [[Q26|26]] as examples. To view the source, click "Edit".
-- All question pages already have a basic skeleton. This consists of three sections: "Question", "Answer", and **Refs**, each of which is under a level-three markdown header. The "Question" sections are already filled in and probably shouldn't be edited. Please respect the structure to keep things consistent.
+- All question pages already have a basic skeleton. This consists of three sections: "Question", **Answer**, and **Refs**, each of which is under a level-three markdown header. The **Question** sections are already filled in and probably shouldn't be edited. Please respect the structure to keep things consistent.
 - At the top of the index you'll see indicators for how many questions have full and how many have partial responses. There are also bullets under individual questions if those questions have TODO items (see below). I have a script that will run every day and update these indicators, so you don't need to worry about updating this when you add something.
 
 ## Answer Section
