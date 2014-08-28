@@ -1,4 +1,4 @@
-##### **0**/**1**/**88**(complete/partial/untouched)
+##### **0**/**1**/**88** (complete/partial/untouched)
 
 - [[all questions|home]]
 - [[complete questions|complete]]
@@ -21,6 +21,7 @@
 - **9**\* [[What is the problem of invariance in perception and what are some models for how it is solved in the brain?|9]]
 - **10**\* [[What are the differences between the neural substrates of conscious versus unconscious processing of stimuli in the environment?|10]]
 - **11**\* [[What is Bayes' Rule? Explain how an aspect of perception can be expressed in terms of Bayes' Rule. (See: Wolpert & Ghahramani)|11]]
+
 ### II. Control of Movement
 
 - **12**\* [[Describe the key cortical areas and subcortical structures of the motor system. Give an example of how these components contribute to the performance of a simple motor task such as reaching and how they contribute to the performance of a skilled action like playing the piano. |12]]
@@ -29,6 +30,7 @@
 - **15**\* [[What is a central pattern generator? Choose a well-studied CPG and describe how it functions.|15]]
 - **16**\* [[What is the function of the cerebellum in motor control? Describe the basic microcircuit for integrating sensory cues and motor control signals in the cerebellum.|16]]
 - **17**\* [[Describe the major components of a generic brain-machine interface for restoring motor function in a paralyzed person.|17]]
+
 ### III. Neuronal Biophysics
 
 - **18**\* [[How do K+ channels pass K+ and Rb+ but exclude Na+ and Cs+?|18]]
@@ -39,6 +41,7 @@
 - **23**\* [[What is the ionic basis of the basic features of an action potential?|23]]
 - **24**\* [[How do electrical signals propagate or dissipate through a dendritic tree?|24]]
 - **25**\* [[In computational neuroscience, what is an integrate-and-fire neuron? How does it differ from a real neuron?|25]]
+
 ### IV. Synaptic Transmission and Plasticity
 
 - **26**\* [[What are the steps in synaptic transmission?|26]]
@@ -48,6 +51,7 @@
 - **29**\* [[Describe how the NMDA receptor functions, and how it implements the Hebbian model of learning at the synaptic level?|29]]
 - **30**\* [[What is homeostatic plasticity?|30]]
 - **31**\* [[What are gap junctions, and how do they impact the function of neural networks? |31]]
+
 ### V. Development
 
 - **32**\* [[What is a morphogen? How do morphogens generate different cell fates in the spinal cord?|32]]
@@ -58,6 +62,7 @@
 - **37**\* [[What is the evidence for and against the existence of critical periods in brain development?|37]]
 - **38**\* [[What is adult neurogenesis? Where does it occur in the brain? Describe evidence that adult neurogenesis is involved in different types of learning.|38]]
 - **39**\* [[What has resting-state fMRI research revealed about the development of large-scale brain networks in humans?|39]]
+
 ### VI. Learning and Memory
 
 - **40**\* [[Define the following types of learning and memory and summarize their neural correlates: working memory, declarative/semantic memory, perceptual learning, procedural learning, episodic memory.|40]]
@@ -67,6 +72,7 @@
 - **44**\* [[What are place cells and grid cells, and where are they found? How do these cells implement Tolman’s idea of a cognitive map of space?|44]]
 - **45**\* [[What is a Hopfield network (also known as an 'attractor neural network')? Explain the principle by which memories are stored in such networks.|45]]
 - **46**\* [[How you distinguish whether a difference in behavior between two ages is due to an innate developmental program versus learning?|46]]
+
 ### VII. Neural Networks and Coding
 
 - **47**\* [[Describe the differences between rate coding and temporal coding, and give examples of each in the nervous system.|47]]
@@ -76,6 +82,7 @@
 - **51**\* [[Draw a neural circuit representing feedforward inhibition and one representing lateral inhibition. What are the major computational roles of these circuit motifs?|51]]
 - **52**\* [[Describe how the receptive field of a visual cortical neuron is measured using reverse correlation or similar approaches. Qualitatively, how well does this description account for the response properties of a typical neuron in V1? V2? MT? IT?|52]]
 - **53**\* [[A typical cortical neuron receives the vast majority of its synaptic input from other cortical neurons. If each input is roughly Poisson in its firing statistics, then what should the output statistics of the neuron resemble? If this model neuron's output is not Poisson, then propose some possible explanations for how it is that the output of cortical neurons are highly variable despite the many random inputs they receive.|53]]
+
 ### VIII. Neuromodulation and Brain State
 
 - **54**\* [[Describe how circadian rhythms are generated at the cellular level.|54]]
@@ -85,6 +92,7 @@
 - **58**\* [[What are the different types of sleep and their associated neural substrates? Describe current models for the functions of these different types of sleep.|58]]
 - **59**\* [[Choose your favorite two frequency bands of cortical oscillations (alpha, beta, gamma, delta, theta). What functions have been proposed to arise from them?|59]]
 - **60**\* [[What is spontaneous activity in the nervous system? Is it random? What does it arise from?|60]]
+
 ### IX. Attention and Executive Functions
 
 - **61**\* [[What are the similarities and differences between endogenous/top-down and exogenous/bottom-up attention? What is known about their anatomical substrates and physiological mechanisms?|61]]
@@ -94,6 +102,7 @@
 - **65**\* [[How does the brain process rewards and punishments?|65]]
 - **66**\* [[Describe the roles believed to be played by (i) orbital frontal cortex and (ii) ventromedial prefrontal cortex in emotional processing, giving evidence from primate (human and/or non- human) neuroscience studies.|66]]
 - **67**\* [[Is there a specialized neural system for processing social information? What is the evidence for and against such a hypothesis? (See: Adolphs 2003)|67]]
+
 ### X. Anatomy and Organization
 
 - **68**\* [[What are the basic functions of glia and mechanisms of gliotransmission?|68]]
@@ -105,6 +114,7 @@
 - **74**\* [[What is the minimum wiring length principle, and what organizational features of the nervous system are hypothesized to arise from it?|74]]
 - **75**\* [[Is the frontal cortex organized hierarchically in a similar fashion to the visual cortex? More generally, what evidence is used to demonstrate hierarchy of brain areas?|75]]
 - **76**\* [[Name two brain areas thought to be involved in language. What roles they seem to play?|76]]
+
 ### XI. Tools and Methods
 
 - **77**\* [[What is channelrhodopsin, what organism was it derived from, and how does it control activity in a neuron?|77]]
@@ -115,12 +125,14 @@
 - **82**\* [[What is information theory? What does entropy measure? Mutual information? How are these quantities relevant to questions of neural coding? (See: Dayan & Abbott, Chapter 4)|82]]
 - **83**\* [[How does fMRI work? What neurovascular mechanisms generate the BOLD signal?|83]]
 - **84**\* [[Describe the advantages and disadvantages of each the following experimental methods for cognitive neuroscience studies: PET, EEG, TMS.|84]]
+
 ### XII. Diseases of the Nervous System
 
 - **85**\* [[Explain what is meant by templated protein misfolding (seeded protein misfolding). Give some examples of the role of this process in neurological disease.|85]]
 - **86**\* [[What are the primary neuromodulatory systems affected in depression? What types of drugs are used to treat depression and what are their mechanisms of action?|86]]
 - **87**\* [[Much of our knowledge of brain function comes from the study of patients with neurological disorders. Give two examples from neuropsychology that have led to important insights into brain organization. Describe limitations or concerns with this method.|87]]
 - **88**\* [[What is the neurobiological basis for addiction?|88]]
+
 ### XIII. History
 
 - **89**\* [[For each of these Nobel Prizes, what was the major discovery associated with each? Faculty will choose 3 to examine. i) Golgi & Ramon y Cajal; ii) Sherrington & Adrian; iii) Hodgkin & Huxley; iv) Dale & Loewi; v) Eccles; vi) Katz, Axelrod & von Euler; vii) Hubel, Wiesel, and Sperry; xiii) Neher & Sakmann; ix) Axel & Buck; x) Mansfield & Lauterbur; xi) Greengard, Kandel, and Carlsson; xii) Rothman, Schekman, and Sudhof|89]]
