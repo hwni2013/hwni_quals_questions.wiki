@@ -1,4 +1,4 @@
-##### **0**/**0**/**0** (complete/partial/untoched)
+##### 0 complete (complete/partial/untoched)
 
 - [[complete questions|complete]]
 - [[partially answered questions|partial]]
