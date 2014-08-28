@@ -1,4 +1,4 @@
-##### **0**/**1**/**88**(complete/partial/untoched)
+##### **0**/**1**/**88**(complete/partial/untouched)
 
 - [[all questions|home]]
 - [[complete questions|complete]]
