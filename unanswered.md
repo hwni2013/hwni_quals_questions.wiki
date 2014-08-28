@@ -1,4 +1,4 @@
-##### 88 unanswered (complete/partial/untoched)
+##### 88 unanswered
 
 - [[complete questions|complete]]
 - [[partially answered questions|partial]]

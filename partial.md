@@ -1,4 +1,4 @@
-##### 1 partial (complete/partial/untoched)
+##### 1 partial
 
 - [[complete questions|complete]]
 - [[partially answered questions|partial]]
