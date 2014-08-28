@@ -1,6 +1,6 @@
 ##### **0**/**1**/**88** (complete/partial/untoched)
 
-- A '*' after a question number indicates that that question is either partially or totally incomplete
+- * after a question number indicates that that question is either partially or totally incomplete
 - Please read the [[Guidelines|guidelines]] before contributing.
 - Contact s.mackesey@gmail.com with any comments, bug reports, or suggestions.
 
