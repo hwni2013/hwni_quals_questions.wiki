@@ -1,9 +1,10 @@
-  - Questions complete/partially-complete/untouched: 0/1/88
-  - A '*' after a question number indicates that that question is either partially or totally incomplete
-  - Please read the [[Guidelines|guidelines]] before contributing.
-  - Contact s.mackesey@gmail.com with any comments, bug reports, or suggestions.
+##### **0**/**1**/**88** (complete/partial/untoched)
 
-  ### I. Sensation
+- A '*' after a question number indicates that that question is either partially or totally incomplete
+- Please read the [[Guidelines|guidelines]] before contributing.
+- Contact s.mackesey@gmail.com with any comments, bug reports, or suggestions.
+
+### I. Sensation
 
 - **1**\* [[Describe the signal transduction cascades for sensory detection of light, odors, and tastes in mammals.|1]]
 - **10**\* [[What are the differences between the neural substrates of conscious versus unconscious processing of stimuli in the environment?|10]]
