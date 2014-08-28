@@ -1,7 +1,6 @@
-[[Index|home]]
-
 ##### 0 complete
 
+- [[all questions|home]]
 - [[complete questions|complete]]
 - [[partially answered questions|partial]]
 - [[totally unanswered questions|unanswered]]

@@ -1,7 +1,6 @@
-[[Index|home]]
-
 ##### 88 unanswered
 
+- [[all questions|home]]
 - [[complete questions|complete]]
 - [[partially answered questions|partial]]
 - [[totally unanswered questions|unanswered]]

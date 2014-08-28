@@ -1,5 +1,6 @@
 ##### **0**/**1**/**88**(complete/partial/untoched)
 
+- [[all questions|home]]
 - [[complete questions|complete]]
 - [[partially answered questions|partial]]
 - [[totally unanswered questions|unanswered]]
