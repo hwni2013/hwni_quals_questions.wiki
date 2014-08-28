@@ -1,4 +1,4 @@
-[[Index|index]]
+[[Index|home]]
 
 ##### 1 partial
 
