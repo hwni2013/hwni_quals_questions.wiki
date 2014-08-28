@@ -1,3 +1,5 @@
+[[Index|index]]
+
 ##### 1 partial
 
 - [[complete questions|complete]]
