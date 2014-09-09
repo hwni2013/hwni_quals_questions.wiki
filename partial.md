@@ -1,4 +1,4 @@
-##### 1 partial
+##### 2 partial
 
 - [[all questions|home]]
 - [[complete questions|complete]]
@@ -8,7 +8,11 @@
 - Please read the [[Guidelines|guidelines]] before contributing.
 - Contact s.mackesey@gmail.com with any comments, bug reports, or suggestions.
 
-### I. Synaptic Transmission and Plasticity
+### I. Sensation
+
+- **1**\* [[Describe the signal transduction cascades for sensory detection of light, odors, and tastes in mammals.|1]]
+
+### II. Synaptic Transmission and Plasticity
 
 - **26**\* [[What are the steps in synaptic transmission?|26]]
     - explain electrical synapses here; see K&S p178

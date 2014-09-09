@@ -1,4 +1,4 @@
-##### **0**/**1**/**88** (complete/partial/untouched)
+##### **0**/**2**/**87** (complete/partial/untouched)
 
 - [[all questions|home]]
 - [[complete questions|complete]]
@@ -24,7 +24,7 @@
 
 ### II. Control of Movement
 
-- **12**\* [[Describe the key cortical areas and subcortical structures of the motor system. Give an example of how these components contribute to the performance of a simple motor task such as reaching and how they contribute to the performance of a skilled action like playing the piano. |12]]
+- **12**\* [[Describe the key cortical areas and subcortical structures of the motor system. Give an example of how these components contribute to the performance of a simple motor task such as reaching and how they contribute to the performance of a skilled action like playing the piano.|12]]
 - **13**\* [[How is M1 organized? What features of movement are represented in spiking of M1 neurons?|13]]
 - **14**\* [[What are the basal ganglia and their major component circuits? What role do the basal ganglia play in movement and choice of movements? What neurological or psychiatric diseases are caused by basal ganglia dysfunction, and what specific circuits are affected by these diseases?|14]]
 - **15**\* [[What is a central pattern generator? Choose a well-studied CPG and describe how it functions.|15]]
@@ -50,7 +50,7 @@
 - **28**\* [[How is neurotransmitter activity terminated, after its release at a synapse?|28]]
 - **29**\* [[Describe how the NMDA receptor functions, and how it implements the Hebbian model of learning at the synaptic level?|29]]
 - **30**\* [[What is homeostatic plasticity?|30]]
-- **31**\* [[What are gap junctions, and how do they impact the function of neural networks? |31]]
+- **31**\* [[What are gap junctions, and how do they impact the function of neural networks?|31]]
 
 ### V. Development
 
@@ -86,7 +86,7 @@
 ### VIII. Neuromodulation and Brain State
 
 - **54**\* [[Describe how circadian rhythms are generated at the cellular level.|54]]
-- **55**\* [[How does neuronal activity alter gene expression? Describe one signaling pathway (and its key components) that transduces activity into transcriptional changes. |55]]
+- **55**\* [[How does neuronal activity alter gene expression? Describe one signaling pathway (and its key components) that transduces activity into transcriptional changes.|55]]
 - **56**\* [[Describe the differences between neural and endocrine signaling. What approaches could one apply to uncover neural circuits involved in hormonal regulation of a behavior versus neural control?|56]]
 - **57**\* [[What are the major physiological and cognitive/behavioral functions of the following neuromodulators: acetylcholine, dopamine, serotonin, noradrenaline?|57]]
 - **58**\* [[What are the different types of sleep and their associated neural substrates? Describe current models for the functions of these different types of sleep.|58]]
