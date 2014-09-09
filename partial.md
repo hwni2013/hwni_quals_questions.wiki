@@ -1,4 +1,4 @@
-##### 2 partial
+##### 3 partial
 
 - [[all questions|home]]
 - [[complete questions|complete]]
@@ -11,6 +11,7 @@
 ### I. Sensation
 
 - **1**\* [[Describe the signal transduction cascades for sensory detection of light, odors, and tastes in mammals.|1]]
+- **2**\* [[What were the fundamental findings of Hubel & Wiesel, J. Physiol. 1962?|2]]
 
 ### II. Synaptic Transmission and Plasticity
 
