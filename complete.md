@@ -1,4 +1,4 @@
-##### 0 complete
+##### 2 complete
 
 - [[all questions|home]]
 - [[complete questions|complete]]
@@ -8,3 +8,10 @@
 - Please read the [[Guidelines|guidelines]] before contributing.
 - Contact s.mackesey@gmail.com with any comments, bug reports, or suggestions.
 
+### I. Sensation
+
+- **11** [[What is Bayes' Rule? Explain how an aspect of perception can be expressed in terms of Bayes' Rule. (See: Wolpert & Ghahramani)|11]]
+
+### II. Neuronal Biophysics
+
+- **25** [[In computational neuroscience, what is an integrate-and-fire neuron? How does it differ from a real neuron?|25]]

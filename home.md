@@ -1,4 +1,4 @@
-##### **0**/**4**/**85** (complete/partial/untouched)
+##### **2**/**4**/**83** (complete/partial/untouched)
 
 - [[all questions|home]]
 - [[complete questions|complete]]
@@ -20,7 +20,7 @@
 - **8**\* [[How do changes in the amount or statistics of sensory experience alter the topography of sensory maps in primary sensory cortex? Describe one example of this process in development and another example in adulthood.|8]]
 - **9**\* [[What is the problem of invariance in perception and what are some models for how it is solved in the brain?|9]]
 - **10**\* [[What are the differences between the neural substrates of conscious versus unconscious processing of stimuli in the environment?|10]]
-- **11**\* [[What is Bayes' Rule? Explain how an aspect of perception can be expressed in terms of Bayes' Rule. (See: Wolpert & Ghahramani)|11]]
+- **11** [[What is Bayes' Rule? Explain how an aspect of perception can be expressed in terms of Bayes' Rule. (See: Wolpert & Ghahramani)|11]]
 
 ### II. Control of Movement
 
@@ -40,7 +40,7 @@
 - **22**\* [[What is the ionic basis of the resting potential? Draw an equivalent circuit model of the resting membrane.|22]]
 - **23**\* [[What is the ionic basis of the basic features of an action potential?|23]]
 - **24**\* [[How do electrical signals propagate or dissipate through a dendritic tree?|24]]
-- **25**\* [[In computational neuroscience, what is an integrate-and-fire neuron? How does it differ from a real neuron?|25]]
+- **25** [[In computational neuroscience, what is an integrate-and-fire neuron? How does it differ from a real neuron?|25]]
 
 ### IV. Synaptic Transmission and Plasticity
 
