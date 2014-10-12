@@ -1,4 +1,4 @@
-##### 4 partial
+##### 5 partial
 
 - [[all questions|home]]
 - [[complete questions|complete]]
@@ -14,7 +14,11 @@
 - **2**\* [[What were the fundamental findings of Hubel & Wiesel, J. Physiol. 1962?|2]]
 - **3**\* [[How is the olfactory system organized? How do neural circuits for innate vs. learned olfactory behaviors differ?|3]]
 
-### II. Synaptic Transmission and Plasticity
+### II. Control of Movement
+
+- **16**\* [[What is the function of the cerebellum in motor control? Describe the basic microcircuit for integrating sensory cues and motor control signals in the cerebellum.|16]]
+
+### III. Synaptic Transmission and Plasticity
 
 - **26**\* [[What are the steps in synaptic transmission?|26]]
     - explain electrical synapses here; see K&S p178
