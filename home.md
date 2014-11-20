@@ -1,4 +1,4 @@
-##### **2**/**5**/**82** (complete/partial/untouched)
+##### **5**/**8**/**76** (complete/partial/untouched)
 
 - [[all questions|home]]
 - [[complete questions|complete]]
@@ -20,6 +20,8 @@
 - **8**\* [[How do changes in the amount or statistics of sensory experience alter the topography of sensory maps in primary sensory cortex? Describe one example of this process in development and another example in adulthood.|8]]
 - **9**\* [[What is the problem of invariance in perception and what are some models for how it is solved in the brain?|9]]
 - **10**\* [[What are the differences between the neural substrates of conscious versus unconscious processing of stimuli in the environment?|10]]
+    - Explain how the neural correlate of conscious awareness results from difference in neural processing.
+    - Please check if I forgot something important.
 - **11** [[What is Bayes' Rule? Explain how an aspect of perception can be expressed in terms of Bayes' Rule. (See: Wolpert & Ghahramani)|11]]
 
 ### II. Control of Movement
@@ -48,7 +50,7 @@
     - explain electrical synapses here; see K&S p178
 - **27**\* [[What are the most common mechanisms responsible for synaptic facilitation and depression?|27]]
 - **28**\* [[How is neurotransmitter activity terminated, after its release at a synapse?|28]]
-- **29**\* [[Describe how the NMDA receptor functions, and how it implements the Hebbian model of learning at the synaptic level?|29]]
+- **29** [[Describe how the NMDA receptor functions, and how it implements the Hebbian model of learning at the synaptic level?|29]]
 - **30**\* [[What is homeostatic plasticity?|30]]
 - **31**\* [[What are gap junctions, and how do they impact the function of neural networks?|31]]
 
@@ -89,6 +91,7 @@
 - **55**\* [[How does neuronal activity alter gene expression? Describe one signaling pathway (and its key components) that transduces activity into transcriptional changes.|55]]
 - **56**\* [[Describe the differences between neural and endocrine signaling. What approaches could one apply to uncover neural circuits involved in hormonal regulation of a behavior versus neural control?|56]]
 - **57**\* [[What are the major physiological and cognitive/behavioral functions of the following neuromodulators: acetylcholine, dopamine, serotonin, noradrenaline?|57]]
+    - serotonin, and noradrenaline
 - **58**\* [[What are the different types of sleep and their associated neural substrates? Describe current models for the functions of these different types of sleep.|58]]
 - **59**\* [[Choose your favorite two frequency bands of cortical oscillations (alpha, beta, gamma, delta, theta). What functions have been proposed to arise from them?|59]]
 - **60**\* [[What is spontaneous activity in the nervous system? Is it random? What does it arise from?|60]]
@@ -112,8 +115,8 @@
 - **72**\* [[How does the peripheral nervous system regenerate after damage? Why is regeneration much more limited in the central nervous system?|72]]
 - **73**\* [[Beginning with Vernon Mountcastle, give three examples of columnar organization in different cortical areas.|73]]
 - **74**\* [[What is the minimum wiring length principle, and what organizational features of the nervous system are hypothesized to arise from it?|74]]
-- **75**\* [[Is the frontal cortex organized hierarchically in a similar fashion to the visual cortex? More generally, what evidence is used to demonstrate hierarchy of brain areas?|75]]
-- **76**\* [[Name two brain areas thought to be involved in language. What roles they seem to play?|76]]
+- **75** [[Is the frontal cortex organized hierarchically in a similar fashion to the visual cortex? More generally, what evidence is used to demonstrate hierarchy of brain areas?|75]]
+- **76** [[Name two brain areas thought to be involved in language. What roles they seem to play?|76]]
 
 ### XI. Tools and Methods
 
@@ -135,4 +138,5 @@
 
 ### XIII. History
 
-- **89**\* [[For each of these Nobel Prizes, what was the major discovery associated with each? Faculty will choose 3 to examine. i) Golgi & Ramon y Cajal; ii) Sherrington & Adrian; iii) Hodgkin & Huxley; iv) Dale & Loewi; v) Eccles; vi) Katz, Axelrod & von Euler; vii) Hubel, Wiesel, and Sperry; xiii) Neher & Sakmann; ix) Axel & Buck; x) Mansfield & Lauterbur; xi) Greengard, Kandel, and Carlsson; xii) Rothman, Schekman, and Sudhof|89]]
+- **89**\* [[For each of these Nobel Prizes, what was the major discovery associated with each? Faculty will choose 3 to examine. i) Golgi & Ramon y Cajal; ii) Sherrington & Adrian; iii) Hodgkin & Huxley; iv) Dale & Loewi; v) Eccles; vi) Katz, Axelrod & von Euler; vii) Hubel, Wiesel, and Sperry; xiii) Neher & Sakmann; ix) Axel & Buck; x) Mansfield & Lauterbur; xi) Greengard, Kandel, and Carlsson; xii) Rothman, Schekman, and Sudhof; xiii) O'Keefe, Moser, and Moser|89]]
+    - laureates i-xii

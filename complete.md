@@ -1,4 +1,4 @@
-##### 2 complete
+##### 5 complete
 
 - [[all questions|home]]
 - [[complete questions|complete]]
@@ -15,3 +15,12 @@
 ### II. Neuronal Biophysics
 
 - **25** [[In computational neuroscience, what is an integrate-and-fire neuron? How does it differ from a real neuron?|25]]
+
+### III. Synaptic Transmission and Plasticity
+
+- **29** [[Describe how the NMDA receptor functions, and how it implements the Hebbian model of learning at the synaptic level?|29]]
+
+### IV. Anatomy and Organization
+
+- **75** [[Is the frontal cortex organized hierarchically in a similar fashion to the visual cortex? More generally, what evidence is used to demonstrate hierarchy of brain areas?|75]]
+- **76** [[Name two brain areas thought to be involved in language. What roles they seem to play?|76]]
