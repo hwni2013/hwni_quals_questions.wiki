@@ -1,4 +1,4 @@
-##### 76 unanswered
+##### 75 unanswered
 
 - [[all questions|home]]
 - [[complete questions|complete]]
@@ -94,7 +94,6 @@
 
 ### X. Anatomy and Organization
 
-- **68**\* [[What are the basic functions of glia and mechanisms of gliotransmission?|68]]
 - **69**\* [[Many genes are differentially expressed in only a subset of neurons. What are some functional consequences of this molecular specialization of neurons?|69]]
 - **70**\* [[What is the neuro-vascular unit? What are the components and regulation of blood-brain- barrier function? How does blood-brain-barrier function affect neural excitability?|70]]
 - **71**\* [[Describe the major divisions and functions of the peripheral nervous system.|71]]
