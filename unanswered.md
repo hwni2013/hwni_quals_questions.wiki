@@ -1,4 +1,4 @@
-##### 75 unanswered
+##### 78 unanswered
 
 - [[all questions|home]]
 - [[complete questions|complete]]
@@ -10,6 +10,9 @@
 
 ### I. Sensation
 
+- **1**\* [[Describe the signal transduction cascades for sensory detection of light, odors, and tastes in mammals.|1]]
+- **2**\* [[What were the fundamental findings of Hubel & Wiesel, J. Physiol. 1962?|2]]
+- **3**\* [[How is the olfactory system organized? How do neural circuits for innate vs. learned olfactory behaviors differ?|3]]
 - **4**\* [[What principles determine which sensory inputs are over-represented (magnified) within sensory maps in the brain?|4]]
 - **5**\* [[What are the different roles of the dorsal and ventral processing streams in extrastriate cortex? What are the major brain areas within these streams? Give examples of neural tuning within these areas.|5]]
 - **6**\* [[Give two examples of multisensory integration, and explain how they are generated in the brain.|6]]

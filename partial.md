@@ -1,4 +1,4 @@
-##### 7 partial
+##### 4 partial
 
 - [[all questions|home]]
 - [[complete questions|complete]]
@@ -10,9 +10,6 @@
 
 ### I. Sensation
 
-- **1**\* [[Describe the signal transduction cascades for sensory detection of light, odors, and tastes in mammals.|1]]
-- **2**\* [[What were the fundamental findings of Hubel & Wiesel, J. Physiol. 1962?|2]]
-- **3**\* [[How is the olfactory system organized? How do neural circuits for innate vs. learned olfactory behaviors differ?|3]]
 - **10**\* [[What are the differences between the neural substrates of conscious versus unconscious processing of stimuli in the environment?|10]]
     - Explain how the neural correlate of conscious awareness results from difference in neural processing.
     - Please check if I forgot something important.
