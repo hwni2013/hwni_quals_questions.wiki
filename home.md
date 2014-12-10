@@ -36,7 +36,6 @@
     - Please check if I forgot something important.
 - **11**\* [[What is Bayes' Rule? Explain how an aspect of perception can be expressed in terms of Bayes' Rule. (See: Wolpert & Ghahramani)|11]]
     - Review (???)
-    - Review (???)
 
 ### II. Control of Movement
 
@@ -71,7 +70,6 @@
     - Answer (???)
 - **25**\* [[In computational neuroscience, what is an integrate-and-fire neuron? How does it differ from a real neuron?|25]]
     - Review (???)
-    - Review (???)
 
 ### IV. Synaptic Transmission and Plasticity
 
@@ -83,7 +81,6 @@
 - **28**\* [[How is neurotransmitter activity terminated, after its release at a synapse?|28]]
     - Answer (???)
 - **29**\* [[Describe how the NMDA receptor functions, and how it implements the Hebbian model of learning at the synaptic level?|29]]
-    - Review (???)
     - Review (???)
 - **30**\* [[What is homeostatic plasticity?|30]]
     - Answer (???)
@@ -153,7 +150,6 @@
     - Answer (???)
 - **57**\* [[What are the major physiological and cognitive/behavioral functions of the following neuromodulators: acetylcholine, dopamine, serotonin, noradrenaline?|57]]
     - Review (???)
-    - Review (???)
 - **58**\* [[What are the different types of sleep and their associated neural substrates? Describe current models for the functions of these different types of sleep.|58]]
     - Answer (???)
 - **59**\* [[Choose your favorite two frequency bands of cortical oscillations (alpha, beta, gamma, delta, theta). What functions have been proposed to arise from them?|59]]
@@ -182,7 +178,6 @@
 
 - **68**\* [[What are the basic functions of glia and mechanisms of gliotransmission?|68]]
     - Review (???)
-    - Review (???)
 - **69**\* [[Many genes are differentially expressed in only a subset of neurons. What are some functional consequences of this molecular specialization of neurons?|69]]
     - Answer (???)
 - **70**\* [[What is the neuro-vascular unit? What are the components and regulation of blood-brain- barrier function? How does blood-brain-barrier function affect neural excitability?|70]]
@@ -197,9 +192,7 @@
     - Answer (???)
 - **75**\* [[Is the frontal cortex organized hierarchically in a similar fashion to the visual cortex? More generally, what evidence is used to demonstrate hierarchy of brain areas?|75]]
     - Review (???)
-    - Review (???)
 - **76**\* [[Name two brain areas thought to be involved in language. What roles they seem to play?|76]]
-    - Review (???)
     - Review (???)
 
 ### XI. Tools and Methods
