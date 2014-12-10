@@ -2,6 +2,7 @@
 
 - [[all questions|home]]
 - [[complete questions|complete]]
+- [[answered questions|answered]]
 - [[partially answered questions|partial]]
 - [[totally unanswered questions|unanswered]]
 - * after a question number indicates that that question is either partially or totally incomplete

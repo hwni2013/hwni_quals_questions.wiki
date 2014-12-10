@@ -1,7 +1,8 @@
-##### **7**/**4**/**78** (complete/partial/untouched)
+##### **0**/**7**/**4**/**78** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete questions|complete]]
+- [[answered questions|answered]]
 - [[partially answered questions|partial]]
 - [[totally unanswered questions|unanswered]]
 - * after a question number indicates that that question is either partially or totally incomplete
@@ -33,7 +34,7 @@
     - Answer (???)
     - Explain how the neural correlate of conscious awareness results from difference in neural processing.
     - Please check if I forgot something important.
-- **11** [[What is Bayes' Rule? Explain how an aspect of perception can be expressed in terms of Bayes' Rule. (See: Wolpert & Ghahramani)|11]]
+- **11**\* [[What is Bayes' Rule? Explain how an aspect of perception can be expressed in terms of Bayes' Rule. (See: Wolpert & Ghahramani)|11]]
     - Review (???)
     - Review (???)
 
@@ -68,7 +69,7 @@
     - Answer (???)
 - **24**\* [[How do electrical signals propagate or dissipate through a dendritic tree?|24]]
     - Answer (???)
-- **25** [[In computational neuroscience, what is an integrate-and-fire neuron? How does it differ from a real neuron?|25]]
+- **25**\* [[In computational neuroscience, what is an integrate-and-fire neuron? How does it differ from a real neuron?|25]]
     - Review (???)
     - Review (???)
 
@@ -81,7 +82,7 @@
     - Answer (???)
 - **28**\* [[How is neurotransmitter activity terminated, after its release at a synapse?|28]]
     - Answer (???)
-- **29** [[Describe how the NMDA receptor functions, and how it implements the Hebbian model of learning at the synaptic level?|29]]
+- **29**\* [[Describe how the NMDA receptor functions, and how it implements the Hebbian model of learning at the synaptic level?|29]]
     - Review (???)
     - Review (???)
 - **30**\* [[What is homeostatic plasticity?|30]]
@@ -150,7 +151,7 @@
     - Answer (???)
 - **56**\* [[Describe the differences between neural and endocrine signaling. What approaches could one apply to uncover neural circuits involved in hormonal regulation of a behavior versus neural control?|56]]
     - Answer (???)
-- **57** [[What are the major physiological and cognitive/behavioral functions of the following neuromodulators: acetylcholine, dopamine, serotonin, noradrenaline?|57]]
+- **57**\* [[What are the major physiological and cognitive/behavioral functions of the following neuromodulators: acetylcholine, dopamine, serotonin, noradrenaline?|57]]
     - Review (???)
     - Review (???)
 - **58**\* [[What are the different types of sleep and their associated neural substrates? Describe current models for the functions of these different types of sleep.|58]]
@@ -179,7 +180,7 @@
 
 ### X. Anatomy and Organization
 
-- **68** [[What are the basic functions of glia and mechanisms of gliotransmission?|68]]
+- **68**\* [[What are the basic functions of glia and mechanisms of gliotransmission?|68]]
     - Review (???)
     - Review (???)
 - **69**\* [[Many genes are differentially expressed in only a subset of neurons. What are some functional consequences of this molecular specialization of neurons?|69]]
@@ -194,10 +195,10 @@
     - Answer (???)
 - **74**\* [[What is the minimum wiring length principle, and what organizational features of the nervous system are hypothesized to arise from it?|74]]
     - Answer (???)
-- **75** [[Is the frontal cortex organized hierarchically in a similar fashion to the visual cortex? More generally, what evidence is used to demonstrate hierarchy of brain areas?|75]]
+- **75**\* [[Is the frontal cortex organized hierarchically in a similar fashion to the visual cortex? More generally, what evidence is used to demonstrate hierarchy of brain areas?|75]]
     - Review (???)
     - Review (???)
-- **76** [[Name two brain areas thought to be involved in language. What roles they seem to play?|76]]
+- **76**\* [[Name two brain areas thought to be involved in language. What roles they seem to play?|76]]
     - Review (???)
     - Review (???)
 
