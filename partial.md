@@ -1,7 +1,7 @@
 ##### 4 partial
 
 - [[all questions|home]]
-- [[complete questions|complete]]
+- [[complete (answered and 2x-reviewed) questions|complete]]
 - [[answered questions|answered]]
 - [[partially answered questions|partial]]
 - [[totally unanswered questions|unanswered]]
