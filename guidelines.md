@@ -25,7 +25,9 @@ blah blah neuron blah synapse blah sensation blah god blah life blah purpose
 TODO: add detail to the description of the mechanism by which God intervenes in the brain to initiate neuronal firing
 ```
 
-- if you judge an answer to be complete, indicate this at the bottom with a line that starts with "COMPLETE" followed by your name or initials:
+- if you judge an answer to be complete, indicate this at the bottom with a line that starts with "COMPLETE" followed by your name
+- to mark completion of an official review, add a line after the completion signature that starts with "REVIEWED" followed by your name
+
 
 ```
 ### Answer
@@ -33,6 +35,8 @@ TODO: add detail to the description of the mechanism by which God intervenes in 
 ...
 
 COMPLETE: Sean Mackesey
+REVIEWED: Charles Garfinkle
+REVIEWED: Kata Slama
 ```
 
 ## Reference Section
