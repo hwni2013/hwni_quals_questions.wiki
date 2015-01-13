@@ -1,4 +1,4 @@
-##### 78 unanswered
+##### 71 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -11,8 +11,6 @@
 
 ### I. Sensation
 
-- **1** [[Describe the signal transduction cascades for sensory detection of light, odors, and tastes in mammals.|1]]
-    - Answer (???)
 - **2** [[What were the fundamental findings of Hubel & Wiesel, J. Physiol. 1962?|2]]
     - Answer (???)
 - **3** [[How is the olfactory system organized? How do neural circuits for innate vs. learned olfactory behaviors differ?|3]]
@@ -68,8 +66,6 @@
     - Answer (???)
 - **30** [[What is homeostatic plasticity?|30]]
     - Answer (???)
-- **31** [[What are gap junctions, and how do they impact the function of neural networks?|31]]
-    - Answer (???)
 
 ### V. Development
 
@@ -111,8 +107,6 @@
 
 - **47** [[Describe the differences between rate coding and temporal coding, and give examples of each in the nervous system.|47]]
     - Answer (???)
-- **48** [[What is the principle of sparse coding? Explain its relation to other coding schemes such as dense codes or grandmother cells, and give examples of each in the nervous system. Why is sparse coding more common higher in sensory hierarchies?|48]]
-    - Answer (???)
 - **49** [[What is population coding? Describe the population coding model proposed by Georgopoulos in the 1980s for M1 control of arm direction.|49]]
     - Answer (???)
 - **50** [[Give an example of a specific, well-studied neuronal microcircuit and describe how it performs a specific calculation.|50]]
@@ -135,8 +129,6 @@
 - **58** [[What are the different types of sleep and their associated neural substrates? Describe current models for the functions of these different types of sleep.|58]]
     - Answer (???)
 - **59** [[Choose your favorite two frequency bands of cortical oscillations (alpha, beta, gamma, delta, theta). What functions have been proposed to arise from them?|59]]
-    - Answer (???)
-- **60** [[What is spontaneous activity in the nervous system? Is it random? What does it arise from?|60]]
     - Answer (???)
 
 ### IX. Attention and Executive Functions
@@ -162,8 +154,6 @@
     - Answer (???)
 - **70** [[What is the neuro-vascular unit? What are the components and regulation of blood-brain- barrier function? How does blood-brain-barrier function affect neural excitability?|70]]
     - Answer (???)
-- **71** [[Describe the major divisions and functions of the peripheral nervous system.|71]]
-    - Answer (???)
 - **72** [[How does the peripheral nervous system regenerate after damage? Why is regeneration much more limited in the central nervous system?|72]]
     - Answer (???)
 - **73** [[Beginning with Vernon Mountcastle, give three examples of columnar organization in different cortical areas.|73]]
@@ -181,8 +171,6 @@
     - Answer (???)
 - **80** [[How does an extracellular electrode measure spiking of a neuron? How are spikes different when measured extracellularly verses intracellularly?|80]]
     - Answer (???)
-- **81** [[What is 2-photon microscopy, and how is it used to measure population neural activity?|81]]
-    - Answer (???)
 - **82** [[What is information theory? What does entropy measure? Mutual information? How are these quantities relevant to questions of neural coding? (See: Dayan & Abbott, Chapter 4)|82]]
     - Answer (???)
 - **83** [[How does fMRI work? What neurovascular mechanisms generate the BOLD signal?|83]]
@@ -193,8 +181,6 @@
 ### XII. Diseases of the Nervous System
 
 - **85** [[Explain what is meant by templated protein misfolding (seeded protein misfolding). Give some examples of the role of this process in neurological disease.|85]]
-    - Answer (???)
-- **86** [[What are the primary neuromodulatory systems affected in depression? What types of drugs are used to treat depression and what are their mechanisms of action?|86]]
     - Answer (???)
 - **87** [[Much of our knowledge of brain function comes from the study of patients with neurological disorders. Give two examples from neuropsychology that have led to important insights into brain organization. Describe limitations or concerns with this method.|87]]
     - Answer (???)

@@ -1,4 +1,4 @@
-##### **0**/**7**/**4**/**78** (complete/answered/partial/untouched)
+##### **1**/**14**/**3**/**71** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -12,7 +12,7 @@
 ### I. Sensation
 
 - **1** [[Describe the signal transduction cascades for sensory detection of light, odors, and tastes in mammals.|1]]
-    - Answer (???)
+    - Review (???)
 - **2** [[What were the fundamental findings of Hubel & Wiesel, J. Physiol. 1962?|2]]
     - Answer (???)
 - **3** [[How is the olfactory system organized? How do neural circuits for innate vs. learned olfactory behaviors differ?|3]]
@@ -30,9 +30,7 @@
 - **9** [[What is the problem of invariance in perception and what are some models for how it is solved in the brain?|9]]
     - Answer (???)
 - **10** [[What are the differences between the neural substrates of conscious versus unconscious processing of stimuli in the environment?|10]]
-    - Answer (???)
-    - Explain how the neural correlate of conscious awareness results from difference in neural processing.
-    - Please check if I forgot something important.
+    - Review (???)
 - **11** [[What is Bayes' Rule? Explain how an aspect of perception can be expressed in terms of Bayes' Rule. (See: Wolpert & Ghahramani)|11]]
     - Review (???)
 
@@ -84,7 +82,7 @@
 - **30** [[What is homeostatic plasticity?|30]]
     - Answer (???)
 - **31** [[What are gap junctions, and how do they impact the function of neural networks?|31]]
-    - Answer (???)
+    - Review (???)
 
 ### V. Development
 
@@ -127,7 +125,7 @@
 - **47** [[Describe the differences between rate coding and temporal coding, and give examples of each in the nervous system.|47]]
     - Answer (???)
 - **48** [[What is the principle of sparse coding? Explain its relation to other coding schemes such as dense codes or grandmother cells, and give examples of each in the nervous system. Why is sparse coding more common higher in sensory hierarchies?|48]]
-    - Answer (???)
+    - Review (???)
 - **49** [[What is population coding? Describe the population coding model proposed by Georgopoulos in the 1980s for M1 control of arm direction.|49]]
     - Answer (???)
 - **50** [[Give an example of a specific, well-studied neuronal microcircuit and describe how it performs a specific calculation.|50]]
@@ -148,13 +146,12 @@
 - **56** [[Describe the differences between neural and endocrine signaling. What approaches could one apply to uncover neural circuits involved in hormonal regulation of a behavior versus neural control?|56]]
     - Answer (???)
 - **57** [[What are the major physiological and cognitive/behavioral functions of the following neuromodulators: acetylcholine, dopamine, serotonin, noradrenaline?|57]]
-    - Review (???)
 - **58** [[What are the different types of sleep and their associated neural substrates? Describe current models for the functions of these different types of sleep.|58]]
     - Answer (???)
 - **59** [[Choose your favorite two frequency bands of cortical oscillations (alpha, beta, gamma, delta, theta). What functions have been proposed to arise from them?|59]]
     - Answer (???)
 - **60** [[What is spontaneous activity in the nervous system? Is it random? What does it arise from?|60]]
-    - Answer (???)
+    - Review (???)
 
 ### IX. Attention and Executive Functions
 
@@ -182,7 +179,7 @@
 - **70** [[What is the neuro-vascular unit? What are the components and regulation of blood-brain- barrier function? How does blood-brain-barrier function affect neural excitability?|70]]
     - Answer (???)
 - **71** [[Describe the major divisions and functions of the peripheral nervous system.|71]]
-    - Answer (???)
+    - Review (???)
 - **72** [[How does the peripheral nervous system regenerate after damage? Why is regeneration much more limited in the central nervous system?|72]]
     - Answer (???)
 - **73** [[Beginning with Vernon Mountcastle, give three examples of columnar organization in different cortical areas.|73]]
@@ -205,7 +202,7 @@
 - **80** [[How does an extracellular electrode measure spiking of a neuron? How are spikes different when measured extracellularly verses intracellularly?|80]]
     - Answer (???)
 - **81** [[What is 2-photon microscopy, and how is it used to measure population neural activity?|81]]
-    - Answer (???)
+    - Review (???)
 - **82** [[What is information theory? What does entropy measure? Mutual information? How are these quantities relevant to questions of neural coding? (See: Dayan & Abbott, Chapter 4)|82]]
     - Answer (???)
 - **83** [[How does fMRI work? What neurovascular mechanisms generate the BOLD signal?|83]]
@@ -218,7 +215,7 @@
 - **85** [[Explain what is meant by templated protein misfolding (seeded protein misfolding). Give some examples of the role of this process in neurological disease.|85]]
     - Answer (???)
 - **86** [[What are the primary neuromodulatory systems affected in depression? What types of drugs are used to treat depression and what are their mechanisms of action?|86]]
-    - Answer (???)
+    - Review (???)
 - **87** [[Much of our knowledge of brain function comes from the study of patients with neurological disorders. Give two examples from neuropsychology that have led to important insights into brain organization. Describe limitations or concerns with this method.|87]]
     - Answer (???)
 - **88** [[What is the neurobiological basis for addiction?|88]]
