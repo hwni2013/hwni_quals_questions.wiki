@@ -1,4 +1,4 @@
-##### 14 answered
+##### 15 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -32,6 +32,8 @@
 
 ### IV. Neural Networks and Coding
 
+- **47** [[Describe the differences between rate coding and temporal coding, and give examples of each in the nervous system.|47]]
+    - Review (???)
 - **48** [[What is the principle of sparse coding? Explain its relation to other coding schemes such as dense codes or grandmother cells, and give examples of each in the nervous system. Why is sparse coding more common higher in sensory hierarchies?|48]]
     - Review (???)
 

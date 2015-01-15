@@ -1,4 +1,4 @@
-##### 71 unanswered
+##### 70 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -105,8 +105,6 @@
 
 ### VII. Neural Networks and Coding
 
-- **47** [[Describe the differences between rate coding and temporal coding, and give examples of each in the nervous system.|47]]
-    - Answer (???)
 - **49** [[What is population coding? Describe the population coding model proposed by Georgopoulos in the 1980s for M1 control of arm direction.|49]]
     - Answer (???)
 - **50** [[Give an example of a specific, well-studied neuronal microcircuit and describe how it performs a specific calculation.|50]]
