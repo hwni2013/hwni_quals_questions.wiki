@@ -1,4 +1,4 @@
-##### 15 answered
+##### 13 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -30,19 +30,12 @@
 - **31** [[What are gap junctions, and how do they impact the function of neural networks?|31]]
     - Review (???)
 
-### IV. Neural Networks and Coding
-
-- **47** [[Describe the differences between rate coding and temporal coding, and give examples of each in the nervous system.|47]]
-    - Review (???)
-- **48** [[What is the principle of sparse coding? Explain its relation to other coding schemes such as dense codes or grandmother cells, and give examples of each in the nervous system. Why is sparse coding more common higher in sensory hierarchies?|48]]
-    - Review (???)
-
-### V. Neuromodulation and Brain State
+### IV. Neuromodulation and Brain State
 
 - **60** [[What is spontaneous activity in the nervous system? Is it random? What does it arise from?|60]]
     - Review (???)
 
-### VI. Anatomy and Organization
+### V. Anatomy and Organization
 
 - **68** [[What are the basic functions of glia and mechanisms of gliotransmission?|68]]
     - Review (???)
@@ -53,12 +46,12 @@
 - **76** [[Name two brain areas thought to be involved in language. What roles they seem to play?|76]]
     - Review (???)
 
-### VII. Tools and Methods
+### VI. Tools and Methods
 
 - **81** [[What is 2-photon microscopy, and how is it used to measure population neural activity?|81]]
     - Review (???)
 
-### VIII. Diseases of the Nervous System
+### VII. Diseases of the Nervous System
 
 - **86** [[What are the primary neuromodulatory systems affected in depression? What types of drugs are used to treat depression and what are their mechanisms of action?|86]]
     - Review (???)
