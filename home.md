@@ -1,4 +1,4 @@
-##### **3**/**13**/**3**/**70** (complete/answered/partial/untouched)
+##### **5**/**11**/**3**/**70** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -82,7 +82,6 @@
 - **30** [[What is homeostatic plasticity?|30]]
     - Answer (???)
 - **31** [[What are gap junctions, and how do they impact the function of neural networks?|31]]
-    - Review (???)
 
 ### V. Development
 
@@ -149,7 +148,6 @@
 - **59** [[Choose your favorite two frequency bands of cortical oscillations (alpha, beta, gamma, delta, theta). What functions have been proposed to arise from them?|59]]
     - Answer (???)
 - **60** [[What is spontaneous activity in the nervous system? Is it random? What does it arise from?|60]]
-    - Review (???)
 
 ### IX. Attention and Executive Functions
 
@@ -223,4 +221,4 @@
 
 - **89** [[For each of these Nobel Prizes, what was the major discovery associated with each? Faculty will choose 3 to examine. i) Golgi & Ramon y Cajal; ii) Sherrington & Adrian; iii) Hodgkin & Huxley; iv) Dale & Loewi; v) Eccles; vi) Katz, Axelrod & von Euler; vii) Hubel, Wiesel, and Sperry; xiii) Neher & Sakmann; ix) Axel & Buck; x) Mansfield & Lauterbur; xi) Greengard, Kandel, and Carlsson; xii) Rothman, Schekman, and Sudhof; xiii) O'Keefe, Moser, and Moser|89]]
     - Answer (???)
-    - laureates i-xii
+    - laureates vii-xii

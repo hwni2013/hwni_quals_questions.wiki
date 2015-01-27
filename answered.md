@@ -1,4 +1,4 @@
-##### 13 answered
+##### 11 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -27,15 +27,8 @@
 
 - **29** [[Describe how the NMDA receptor functions, and how it implements the Hebbian model of learning at the synaptic level?|29]]
     - Review (???)
-- **31** [[What are gap junctions, and how do they impact the function of neural networks?|31]]
-    - Review (???)
 
-### IV. Neuromodulation and Brain State
-
-- **60** [[What is spontaneous activity in the nervous system? Is it random? What does it arise from?|60]]
-    - Review (???)
-
-### V. Anatomy and Organization
+### IV. Anatomy and Organization
 
 - **68** [[What are the basic functions of glia and mechanisms of gliotransmission?|68]]
     - Review (???)
@@ -46,12 +39,12 @@
 - **76** [[Name two brain areas thought to be involved in language. What roles they seem to play?|76]]
     - Review (???)
 
-### VI. Tools and Methods
+### V. Tools and Methods
 
 - **81** [[What is 2-photon microscopy, and how is it used to measure population neural activity?|81]]
     - Review (???)
 
-### VII. Diseases of the Nervous System
+### VI. Diseases of the Nervous System
 
 - **86** [[What are the primary neuromodulatory systems affected in depression? What types of drugs are used to treat depression and what are their mechanisms of action?|86]]
     - Review (???)
