@@ -1,4 +1,4 @@
-##### 11 answered
+##### 14 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -25,10 +25,19 @@
 
 ### III. Synaptic Transmission and Plasticity
 
+- **27** [[What are the most common mechanisms responsible for synaptic facilitation and depression?|27]]
+    - Review (???)
+- **28** [[How is neurotransmitter activity terminated, after its release at a synapse?|28]]
+    - Review (???)
 - **29** [[Describe how the NMDA receptor functions, and how it implements the Hebbian model of learning at the synaptic level?|29]]
     - Review (???)
 
-### IV. Anatomy and Organization
+### IV. Learning and Memory
+
+- **44** [[What are place cells and grid cells, and where are they found? How do these cells implement Tolman’s idea of a cognitive map of space?|44]]
+    - Review (???)
+
+### V. Anatomy and Organization
 
 - **68** [[What are the basic functions of glia and mechanisms of gliotransmission?|68]]
     - Review (???)
@@ -39,12 +48,12 @@
 - **76** [[Name two brain areas thought to be involved in language. What roles they seem to play?|76]]
     - Review (???)
 
-### V. Tools and Methods
-
-- **81** [[What is 2-photon microscopy, and how is it used to measure population neural activity?|81]]
-    - Review (???)
-
 ### VI. Diseases of the Nervous System
 
 - **86** [[What are the primary neuromodulatory systems affected in depression? What types of drugs are used to treat depression and what are their mechanisms of action?|86]]
+    - Review (???)
+
+### VII. History
+
+- **89** [[For each of these Nobel Prizes, what was the major discovery associated with each? Faculty will choose 3 to examine. i) Golgi & Ramon y Cajal; ii) Sherrington & Adrian; iii) Hodgkin & Huxley; iv) Dale & Loewi; v) Eccles; vi) Katz, Axelrod & von Euler; vii) Hubel, Wiesel, and Sperry; xiii) Neher & Sakmann; ix) Axel & Buck; x) Mansfield & Lauterbur; xi) Greengard, Kandel, and Carlsson; xii) Rothman, Schekman, and Sudhof; xiii) O'Keefe, Moser, and Moser|89]]
     - Review (???)

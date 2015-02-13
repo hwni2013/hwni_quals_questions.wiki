@@ -1,4 +1,4 @@
-##### 5 complete
+##### 6 complete
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -22,3 +22,7 @@
 
 - **57** [[What are the major physiological and cognitive/behavioral functions of the following neuromodulators: acetylcholine, dopamine, serotonin, noradrenaline?|57]]
 - **60** [[What is spontaneous activity in the nervous system? Is it random? What does it arise from?|60]]
+
+### IV. Tools and Methods
+
+- **81** [[What is 2-photon microscopy, and how is it used to measure population neural activity?|81]]

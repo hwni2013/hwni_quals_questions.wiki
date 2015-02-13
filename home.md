@@ -1,4 +1,4 @@
-##### **5**/**11**/**3**/**70** (complete/answered/partial/untouched)
+##### **6**/**14**/**2**/**67** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -74,9 +74,9 @@
     - Answer (Sean M)
     - explain electrical synapses here; see K&S p178
 - **27** [[What are the most common mechanisms responsible for synaptic facilitation and depression?|27]]
-    - Answer (???)
+    - Review (???)
 - **28** [[How is neurotransmitter activity terminated, after its release at a synapse?|28]]
-    - Answer (???)
+    - Review (???)
 - **29** [[Describe how the NMDA receptor functions, and how it implements the Hebbian model of learning at the synaptic level?|29]]
     - Review (???)
 - **30** [[What is homeostatic plasticity?|30]]
@@ -113,7 +113,7 @@
 - **43** [[What are the major structures and mechanisms that mediate fear conditioning and fear extinction? Is extinction a process of forgetting or learning? What is the evidence?|43]]
     - Answer (???)
 - **44** [[What are place cells and grid cells, and where are they found? How do these cells implement Tolman’s idea of a cognitive map of space?|44]]
-    - Answer (???)
+    - Review (???)
 - **45** [[What is a Hopfield network (also known as an 'attractor neural network')? Explain the principle by which memories are stored in such networks.|45]]
     - Answer (???)
 - **46** [[How you distinguish whether a difference in behavior between two ages is due to an innate developmental program versus learning?|46]]
@@ -198,7 +198,6 @@
 - **80** [[How does an extracellular electrode measure spiking of a neuron? How are spikes different when measured extracellularly verses intracellularly?|80]]
     - Answer (???)
 - **81** [[What is 2-photon microscopy, and how is it used to measure population neural activity?|81]]
-    - Review (???)
 - **82** [[What is information theory? What does entropy measure? Mutual information? How are these quantities relevant to questions of neural coding? (See: Dayan & Abbott, Chapter 4)|82]]
     - Answer (???)
 - **83** [[How does fMRI work? What neurovascular mechanisms generate the BOLD signal?|83]]
@@ -220,5 +219,4 @@
 ### XIII. History
 
 - **89** [[For each of these Nobel Prizes, what was the major discovery associated with each? Faculty will choose 3 to examine. i) Golgi & Ramon y Cajal; ii) Sherrington & Adrian; iii) Hodgkin & Huxley; iv) Dale & Loewi; v) Eccles; vi) Katz, Axelrod & von Euler; vii) Hubel, Wiesel, and Sperry; xiii) Neher & Sakmann; ix) Axel & Buck; x) Mansfield & Lauterbur; xi) Greengard, Kandel, and Carlsson; xii) Rothman, Schekman, and Sudhof; xiii) O'Keefe, Moser, and Moser|89]]
-    - Answer (???)
-    - laureates vii-xii
+    - Review (???)

@@ -1,4 +1,4 @@
-##### 3 partial
+##### 2 partial
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -19,9 +19,3 @@
 - **26** [[What are the steps in synaptic transmission?|26]]
     - Answer (Sean M)
     - explain electrical synapses here; see K&S p178
-
-### III. History
-
-- **89** [[For each of these Nobel Prizes, what was the major discovery associated with each? Faculty will choose 3 to examine. i) Golgi & Ramon y Cajal; ii) Sherrington & Adrian; iii) Hodgkin & Huxley; iv) Dale & Loewi; v) Eccles; vi) Katz, Axelrod & von Euler; vii) Hubel, Wiesel, and Sperry; xiii) Neher & Sakmann; ix) Axel & Buck; x) Mansfield & Lauterbur; xi) Greengard, Kandel, and Carlsson; xii) Rothman, Schekman, and Sudhof; xiii) O'Keefe, Moser, and Moser|89]]
-    - Answer (???)
-    - laureates vii-xii
