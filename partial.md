@@ -24,4 +24,3 @@
 
 - **49** [[What is population coding? Describe the population coding model proposed by Georgopoulos in the 1980s for M1 control of arm direction.|49]]
     - Answer (???)
-    - reference 1986 Gerogopoulos paper
