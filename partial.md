@@ -1,4 +1,4 @@
-##### 2 partial
+##### 3 partial
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -19,3 +19,9 @@
 - **26** [[What are the steps in synaptic transmission?|26]]
     - Answer (Sean M)
     - explain electrical synapses here; see K&S p178
+
+### III. Neural Networks and Coding
+
+- **49** [[What is population coding? Describe the population coding model proposed by Georgopoulos in the 1980s for M1 control of arm direction.|49]]
+    - Answer (???)
+    - reference 1986 Gerogopoulos paper

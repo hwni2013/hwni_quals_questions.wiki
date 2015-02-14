@@ -1,4 +1,4 @@
-##### 67 unanswered
+##### 66 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -99,8 +99,6 @@
 
 ### VII. Neural Networks and Coding
 
-- **49** [[What is population coding? Describe the population coding model proposed by Georgopoulos in the 1980s for M1 control of arm direction.|49]]
-    - Answer (???)
 - **50** [[Give an example of a specific, well-studied neuronal microcircuit and describe how it performs a specific calculation.|50]]
     - Answer (???)
 - **51** [[Draw a neural circuit representing feedforward inhibition and one representing lateral inhibition. What are the major computational roles of these circuit motifs?|51]]

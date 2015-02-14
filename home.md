@@ -1,4 +1,4 @@
-##### **6**/**14**/**2**/**67** (complete/answered/partial/untouched)
+##### **6**/**14**/**3**/**66** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -125,6 +125,7 @@
 - **48** [[What is the principle of sparse coding? Explain its relation to other coding schemes such as dense codes or grandmother cells, and give examples of each in the nervous system. Why is sparse coding more common higher in sensory hierarchies?|48]]
 - **49** [[What is population coding? Describe the population coding model proposed by Georgopoulos in the 1980s for M1 control of arm direction.|49]]
     - Answer (???)
+    - reference 1986 Gerogopoulos paper
 - **50** [[Give an example of a specific, well-studied neuronal microcircuit and describe how it performs a specific calculation.|50]]
     - Answer (???)
 - **51** [[Draw a neural circuit representing feedforward inhibition and one representing lateral inhibition. What are the major computational roles of these circuit motifs?|51]]
