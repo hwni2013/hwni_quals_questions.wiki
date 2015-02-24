@@ -1,4 +1,4 @@
-##### 64 unanswered
+##### 63 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -115,8 +115,6 @@
 - **56** [[Describe the differences between neural and endocrine signaling. What approaches could one apply to uncover neural circuits involved in hormonal regulation of a behavior versus neural control?|56]]
     - Answer (???)
 - **58** [[What are the different types of sleep and their associated neural substrates? Describe current models for the functions of these different types of sleep.|58]]
-    - Answer (???)
-- **59** [[Choose your favorite two frequency bands of cortical oscillations (alpha, beta, gamma, delta, theta). What functions have been proposed to arise from them?|59]]
     - Answer (???)
 
 ### IX. Attention and Executive Functions
