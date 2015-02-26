@@ -1,4 +1,4 @@
-##### 6 partial
+##### 7 partial
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -35,7 +35,12 @@
 - **59** [[Choose your favorite two frequency bands of cortical oscillations (alpha, beta, gamma, delta, theta). What functions have been proposed to arise from them?|59]]
     - Answer (???)
 
-### VI. Diseases of the Nervous System
+### VI. Attention and Executive Functions
+
+- **62** [[Describe the historical debate on early versus late selection theories of attention. What is the physiological evidence supporting each of these theories? (See: Serences & Kastner 2014)|62]]
+    - Answer (???)
+
+### VII. Diseases of the Nervous System
 
 - **87** [[Much of our knowledge of brain function comes from the study of patients with neurological disorders. Give two examples from neuropsychology that have led to important insights into brain organization. Describe limitations or concerns with this method.|87]]
     - Answer (???)

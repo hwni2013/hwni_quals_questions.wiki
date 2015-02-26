@@ -1,4 +1,4 @@
-##### 63 unanswered
+##### 62 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -120,8 +120,6 @@
 ### IX. Attention and Executive Functions
 
 - **61** [[What are the similarities and differences between endogenous/top-down and exogenous/bottom-up attention? What is known about their anatomical substrates and physiological mechanisms?|61]]
-    - Answer (???)
-- **62** [[Describe the historical debate on early versus late selection theories of attention. What is the physiological evidence supporting each of these theories? (See: Serences & Kastner 2014)|62]]
     - Answer (???)
 - **63** [[What is the role of the amygdala? Describe the standard view and more recent alternative views and provide evidence from non-human animal and human neuroscience studies.|63]]
     - Answer (???)
