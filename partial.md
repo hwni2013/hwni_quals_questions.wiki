@@ -1,4 +1,4 @@
-##### 8 partial
+##### 9 partial
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -42,7 +42,12 @@
 - **66** [[Describe the roles believed to be played by (i) orbital frontal cortex and (ii) ventromedial prefrontal cortex in emotional processing, giving evidence from primate (human and/or non- human) neuroscience studies.|66]]
     - Answer (???)
 
-### VII. Diseases of the Nervous System
+### VII. Tools and Methods
+
+- **84** [[Describe the advantages and disadvantages of each the following experimental methods for cognitive neuroscience studies: PET, EEG, TMS.|84]]
+    - Answer (???)
+
+### VIII. Diseases of the Nervous System
 
 - **87** [[Much of our knowledge of brain function comes from the study of patients with neurological disorders. Give two examples from neuropsychology that have led to important insights into brain organization. Describe limitations or concerns with this method.|87]]
     - Answer (???)
