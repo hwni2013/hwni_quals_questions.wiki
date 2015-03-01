@@ -1,4 +1,4 @@
-##### 7 partial
+##### 8 partial
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -38,6 +38,8 @@
 ### VI. Attention and Executive Functions
 
 - **62** [[Describe the historical debate on early versus late selection theories of attention. What is the physiological evidence supporting each of these theories? (See: Serences & Kastner 2014)|62]]
+    - Answer (???)
+- **66** [[Describe the roles believed to be played by (i) orbital frontal cortex and (ii) ventromedial prefrontal cortex in emotional processing, giving evidence from primate (human and/or non- human) neuroscience studies.|66]]
     - Answer (???)
 
 ### VII. Diseases of the Nervous System
