@@ -1,4 +1,4 @@
-##### **6**/**17**/**7**/**59** (complete/answered/partial/untouched)
+##### **6**/**18**/**7**/**58** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -201,7 +201,7 @@
 - **82** [[What is information theory? What does entropy measure? Mutual information? How are these quantities relevant to questions of neural coding? (See: Dayan & Abbott, Chapter 4)|82]]
     - Answer (???)
 - **83** [[How does fMRI work? What neurovascular mechanisms generate the BOLD signal?|83]]
-    - Answer (???)
+    - Review (???)
 - **84** [[Describe the advantages and disadvantages of each the following experimental methods for cognitive neuroscience studies: PET, EEG, TMS.|84]]
     - Review (???)
 

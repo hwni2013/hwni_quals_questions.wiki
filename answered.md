@@ -1,4 +1,4 @@
-##### 17 answered
+##### 18 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -57,6 +57,8 @@
 
 ### VII. Tools and Methods
 
+- **83** [[How does fMRI work? What neurovascular mechanisms generate the BOLD signal?|83]]
+    - Review (???)
 - **84** [[Describe the advantages and disadvantages of each the following experimental methods for cognitive neuroscience studies: PET, EEG, TMS.|84]]
     - Review (???)
 
