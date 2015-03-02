@@ -1,4 +1,4 @@
-##### 7 partial
+##### 8 partial
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -25,22 +25,28 @@
     - Answer (Sean M)
     - explain electrical synapses here; see K&S p178
 
-### IV. Neural Networks and Coding
+### IV. Development
+
+- **39** [[What has resting-state fMRI research revealed about the development of large-scale brain networks in humans?|39]]
+    - Answer (???)
+    - Add ref list
+
+### V. Neural Networks and Coding
 
 - **49** [[What is population coding? Describe the population coding model proposed by Georgopoulos in the 1980s for M1 control of arm direction.|49]]
     - Answer (???)
 
-### V. Neuromodulation and Brain State
+### VI. Neuromodulation and Brain State
 
 - **59** [[Choose your favorite two frequency bands of cortical oscillations (alpha, beta, gamma, delta, theta). What functions have been proposed to arise from them?|59]]
     - Answer (???)
 
-### VI. Attention and Executive Functions
+### VII. Attention and Executive Functions
 
 - **62** [[Describe the historical debate on early versus late selection theories of attention. What is the physiological evidence supporting each of these theories? (See: Serences & Kastner 2014)|62]]
     - Answer (???)
 
-### VII. Diseases of the Nervous System
+### VIII. Diseases of the Nervous System
 
 - **87** [[Much of our knowledge of brain function comes from the study of patients with neurological disorders. Give two examples from neuropsychology that have led to important insights into brain organization. Describe limitations or concerns with this method.|87]]
     - Answer (???)

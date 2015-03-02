@@ -1,4 +1,4 @@
-##### 58 unanswered
+##### 57 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -76,8 +76,6 @@
 - **37** [[What is the evidence for and against the existence of critical periods in brain development?|37]]
     - Answer (???)
 - **38** [[What is adult neurogenesis? Where does it occur in the brain? Describe evidence that adult neurogenesis is involved in different types of learning.|38]]
-    - Answer (???)
-- **39** [[What has resting-state fMRI research revealed about the development of large-scale brain networks in humans?|39]]
     - Answer (???)
 
 ### VI. Learning and Memory

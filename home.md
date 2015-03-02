@@ -1,4 +1,4 @@
-##### **6**/**18**/**7**/**58** (complete/answered/partial/untouched)
+##### **6**/**18**/**8**/**57** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -101,6 +101,7 @@
     - Answer (???)
 - **39** [[What has resting-state fMRI research revealed about the development of large-scale brain networks in humans?|39]]
     - Answer (???)
+    - Add ref list
 
 ### VI. Learning and Memory
 
