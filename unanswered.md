@@ -1,4 +1,4 @@
-##### 60 unanswered
+##### 59 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -89,8 +89,6 @@
 - **42** [[What is the major circuit in the hippocampus? What functional role has been posited for each hippocampal subfield within this circuit?|42]]
     - Answer (???)
 - **43** [[What are the major structures and mechanisms that mediate fear conditioning and fear extinction? Is extinction a process of forgetting or learning? What is the evidence?|43]]
-    - Answer (???)
-- **45** [[What is a Hopfield network (also known as an 'attractor neural network')? Explain the principle by which memories are stored in such networks.|45]]
     - Answer (???)
 - **46** [[How you distinguish whether a difference in behavior between two ages is due to an innate developmental program versus learning?|46]]
     - Answer (???)
