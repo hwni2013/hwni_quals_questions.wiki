@@ -1,4 +1,4 @@
-##### **6**/**18**/**8**/**57** (complete/answered/partial/untouched)
+##### **6**/**19**/**7**/**57** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -100,8 +100,7 @@
 - **38** [[What is adult neurogenesis? Where does it occur in the brain? Describe evidence that adult neurogenesis is involved in different types of learning.|38]]
     - Answer (???)
 - **39** [[What has resting-state fMRI research revealed about the development of large-scale brain networks in humans?|39]]
-    - Answer (???)
-    - Add ref list
+    - Review (???)
 
 ### VI. Learning and Memory
 

@@ -1,4 +1,4 @@
-##### 18 answered
+##### 19 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -32,19 +32,24 @@
 - **29** [[Describe how the NMDA receptor functions, and how it implements the Hebbian model of learning at the synaptic level?|29]]
     - Review (???)
 
-### IV. Learning and Memory
+### IV. Development
+
+- **39** [[What has resting-state fMRI research revealed about the development of large-scale brain networks in humans?|39]]
+    - Review (???)
+
+### V. Learning and Memory
 
 - **44** [[What are place cells and grid cells, and where are they found? How do these cells implement Tolman’s idea of a cognitive map of space?|44]]
     - Review (???)
 - **45** [[What is a Hopfield network (also known as an 'attractor neural network')? Explain the principle by which memories are stored in such networks.|45]]
     - Review (???)
 
-### V. Attention and Executive Functions
+### VI. Attention and Executive Functions
 
 - **66** [[Describe the roles believed to be played by (i) orbital frontal cortex and (ii) ventromedial prefrontal cortex in emotional processing, giving evidence from primate (human and/or non- human) neuroscience studies.|66]]
     - Review (???)
 
-### VI. Anatomy and Organization
+### VII. Anatomy and Organization
 
 - **68** [[What are the basic functions of glia and mechanisms of gliotransmission?|68]]
     - Review (???)
@@ -55,19 +60,19 @@
 - **76** [[Name two brain areas thought to be involved in language. What roles they seem to play?|76]]
     - Review (???)
 
-### VII. Tools and Methods
+### VIII. Tools and Methods
 
 - **83** [[How does fMRI work? What neurovascular mechanisms generate the BOLD signal?|83]]
     - Review (???)
 - **84** [[Describe the advantages and disadvantages of each the following experimental methods for cognitive neuroscience studies: PET, EEG, TMS.|84]]
     - Review (???)
 
-### VIII. Diseases of the Nervous System
+### IX. Diseases of the Nervous System
 
 - **86** [[What are the primary neuromodulatory systems affected in depression? What types of drugs are used to treat depression and what are their mechanisms of action?|86]]
     - Review (???)
 
-### IX. History
+### X. History
 
 - **89** [[For each of these Nobel Prizes, what was the major discovery associated with each? Faculty will choose 3 to examine. i) Golgi & Ramon y Cajal; ii) Sherrington & Adrian; iii) Hodgkin & Huxley; iv) Dale & Loewi; v) Eccles; vi) Katz, Axelrod & von Euler; vii) Hubel, Wiesel, and Sperry; xiii) Neher & Sakmann; ix) Axel & Buck; x) Mansfield & Lauterbur; xi) Greengard, Kandel, and Carlsson; xii) Rothman, Schekman, and Sudhof; xiii) O'Keefe, Moser, and Moser|89]]
     - Review (???)
