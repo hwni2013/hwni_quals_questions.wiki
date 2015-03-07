@@ -1,4 +1,4 @@
-##### 57 unanswered
+##### 56 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -142,8 +142,6 @@
 ### XI. Tools and Methods
 
 - **77** [[What is channelrhodopsin, what organism was it derived from, and how does it control activity in a neuron?|77]]
-    - Answer (???)
-- **78** [[What resources are available at the Allen Brain Atlas?|78]]
     - Answer (???)
 - **79** [[How can you generate a knock-out mouse?|79]]
     - Answer (???)
