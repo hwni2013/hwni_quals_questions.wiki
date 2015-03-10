@@ -1,4 +1,4 @@
-##### 19 answered
+##### 20 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -39,6 +39,8 @@
 
 ### V. Learning and Memory
 
+- **41** [[What is reinforcement learning? How has it been used to understand neural systems involved in decision-making?|41]]
+    - Review (???)
 - **44** [[What are place cells and grid cells, and where are they found? How do these cells implement Tolman’s idea of a cognitive map of space?|44]]
     - Review (???)
 - **45** [[What is a Hopfield network (also known as an 'attractor neural network')? Explain the principle by which memories are stored in such networks.|45]]
