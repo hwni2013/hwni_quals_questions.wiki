@@ -1,4 +1,4 @@
-##### 55 unanswered
+##### 54 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -151,6 +151,4 @@
 ### XII. Diseases of the Nervous System
 
 - **85** [[Explain what is meant by templated protein misfolding (seeded protein misfolding). Give some examples of the role of this process in neurological disease.|85]]
-    - Answer (???)
-- **88** [[What is the neurobiological basis for addiction?|88]]
     - Answer (???)
