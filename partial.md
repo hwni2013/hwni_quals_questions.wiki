@@ -1,4 +1,4 @@
-##### 9 partial
+##### 8 partial
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -47,7 +47,5 @@
 
 ### VIII. Diseases of the Nervous System
 
-- **85** [[Explain what is meant by templated protein misfolding (seeded protein misfolding). Give some examples of the role of this process in neurological disease.|85]]
-    - Answer (???)
 - **87** [[Much of our knowledge of brain function comes from the study of patients with neurological disorders. Give two examples from neuropsychology that have led to important insights into brain organization. Describe limitations or concerns with this method.|87]]
     - Answer (???)
