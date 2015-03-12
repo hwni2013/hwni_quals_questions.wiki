@@ -1,4 +1,4 @@
-##### 54 unanswered
+##### 53 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -146,9 +146,4 @@
 - **80** [[How does an extracellular electrode measure spiking of a neuron? How are spikes different when measured extracellularly verses intracellularly?|80]]
     - Answer (???)
 - **82** [[What is information theory? What does entropy measure? Mutual information? How are these quantities relevant to questions of neural coding? (See: Dayan & Abbott, Chapter 4)|82]]
-    - Answer (???)
-
-### XII. Diseases of the Nervous System
-
-- **85** [[Explain what is meant by templated protein misfolding (seeded protein misfolding). Give some examples of the role of this process in neurological disease.|85]]
     - Answer (???)
