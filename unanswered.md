@@ -1,4 +1,4 @@
-##### 52 unanswered
+##### 51 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -116,8 +116,6 @@
 - **61** [[What are the similarities and differences between endogenous/top-down and exogenous/bottom-up attention? What is known about their anatomical substrates and physiological mechanisms?|61]]
     - Answer (???)
 - **63** [[What is the role of the amygdala? Describe the standard view and more recent alternative views and provide evidence from non-human animal and human neuroscience studies.|63]]
-    - Answer (???)
-- **65** [[How does the brain process rewards and punishments?|65]]
     - Answer (???)
 - **67** [[Is there a specialized neural system for processing social information? What is the evidence for and against such a hypothesis? (See: Adolphs 2003)|67]]
     - Answer (???)
