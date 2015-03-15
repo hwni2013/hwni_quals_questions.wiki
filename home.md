@@ -1,4 +1,4 @@
-##### **6**/**24**/**8**/**51** (complete/answered/partial/untouched)
+##### **6**/**25**/**8**/**50** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -156,7 +156,7 @@
 - **62** [[Describe the historical debate on early versus late selection theories of attention. What is the physiological evidence supporting each of these theories? (See: Serences & Kastner 2014)|62]]
     - Answer (???)
 - **63** [[What is the role of the amygdala? Describe the standard view and more recent alternative views and provide evidence from non-human animal and human neuroscience studies.|63]]
-    - Answer (???)
+    - Review (???)
 - **64** [[What is meant by the ‘value’ of a stimulus in decision-making, and how is this represented in the nervous system?|64]]
     - Review (???)
 - **65** [[How does the brain process rewards and punishments?|65]]

@@ -1,4 +1,4 @@
-##### 24 answered
+##### 25 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -48,6 +48,8 @@
 
 ### VI. Attention and Executive Functions
 
+- **63** [[What is the role of the amygdala? Describe the standard view and more recent alternative views and provide evidence from non-human animal and human neuroscience studies.|63]]
+    - Review (???)
 - **64** [[What is meant by the ‘value’ of a stimulus in decision-making, and how is this represented in the nervous system?|64]]
     - Review (???)
 - **65** [[How does the brain process rewards and punishments?|65]]
