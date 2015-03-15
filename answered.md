@@ -1,4 +1,4 @@
-##### 22 answered
+##### 23 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -48,6 +48,8 @@
 
 ### VI. Attention and Executive Functions
 
+- **64** [[What is meant by the ‘value’ of a stimulus in decision-making, and how is this represented in the nervous system?|64]]
+    - Review (???)
 - **66** [[Describe the roles believed to be played by (i) orbital frontal cortex and (ii) ventromedial prefrontal cortex in emotional processing, giving evidence from primate (human and/or non- human) neuroscience studies.|66]]
     - Review (???)
 

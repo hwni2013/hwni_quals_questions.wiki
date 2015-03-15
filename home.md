@@ -1,4 +1,4 @@
-##### **6**/**22**/**9**/**52** (complete/answered/partial/untouched)
+##### **6**/**23**/**8**/**52** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -158,7 +158,7 @@
 - **63** [[What is the role of the amygdala? Describe the standard view and more recent alternative views and provide evidence from non-human animal and human neuroscience studies.|63]]
     - Answer (???)
 - **64** [[What is meant by the ‘value’ of a stimulus in decision-making, and how is this represented in the nervous system?|64]]
-    - Answer (???)
+    - Review (???)
 - **65** [[How does the brain process rewards and punishments?|65]]
     - Answer (???)
 - **66** [[Describe the roles believed to be played by (i) orbital frontal cortex and (ii) ventromedial prefrontal cortex in emotional processing, giving evidence from primate (human and/or non- human) neuroscience studies.|66]]
