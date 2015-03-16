@@ -42,7 +42,7 @@
 
 ### VII. Tools and Methods
 
-- **78** [[What resources are available at the Allen Brain Atlas?|78]]
+- **79** [[How can you generate a knock-out mouse?|79]]
     - Answer (???)
 
 ### VIII. Diseases of the Nervous System

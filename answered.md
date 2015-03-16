@@ -1,4 +1,4 @@
-##### 25 answered
+##### 26 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -70,6 +70,8 @@
 
 ### VIII. Tools and Methods
 
+- **78** [[What resources are available at the Allen Brain Atlas?|78]]
+    - Review (???)
 - **83** [[How does fMRI work? What neurovascular mechanisms generate the BOLD signal?|83]]
     - Review (???)
 - **84** [[Describe the advantages and disadvantages of each the following experimental methods for cognitive neuroscience studies: PET, EEG, TMS.|84]]

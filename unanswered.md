@@ -1,4 +1,4 @@
-##### 50 unanswered
+##### 49 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -134,8 +134,6 @@
 ### XI. Tools and Methods
 
 - **77** [[What is channelrhodopsin, what organism was it derived from, and how does it control activity in a neuron?|77]]
-    - Answer (???)
-- **79** [[How can you generate a knock-out mouse?|79]]
     - Answer (???)
 - **80** [[How does an extracellular electrode measure spiking of a neuron? How are spikes different when measured extracellularly verses intracellularly?|80]]
     - Answer (???)
