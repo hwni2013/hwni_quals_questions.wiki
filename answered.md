@@ -1,4 +1,4 @@
-##### 26 answered
+##### 27 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -71,6 +71,8 @@
 ### VIII. Tools and Methods
 
 - **78** [[What resources are available at the Allen Brain Atlas?|78]]
+    - Review (???)
+- **79** [[How can you generate a knock-out mouse?|79]]
     - Review (???)
 - **83** [[How does fMRI work? What neurovascular mechanisms generate the BOLD signal?|83]]
     - Review (???)

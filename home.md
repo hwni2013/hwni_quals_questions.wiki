@@ -1,4 +1,4 @@
-##### **6**/**26**/**8**/**49** (complete/answered/partial/untouched)
+##### **6**/**27**/**7**/**49** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -194,7 +194,7 @@
 - **78** [[What resources are available at the Allen Brain Atlas?|78]]
     - Review (???)
 - **79** [[How can you generate a knock-out mouse?|79]]
-    - Answer (???)
+    - Review (???)
 - **80** [[How does an extracellular electrode measure spiking of a neuron? How are spikes different when measured extracellularly verses intracellularly?|80]]
     - Answer (???)
 - **81** [[What is 2-photon microscopy, and how is it used to measure population neural activity?|81]]
