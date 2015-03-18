@@ -1,4 +1,4 @@
-##### **6**/**27**/**8**/**48** (complete/answered/partial/untouched)
+##### **6**/**28**/**7**/**48** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -190,7 +190,7 @@
 ### XI. Tools and Methods
 
 - **77** [[What is channelrhodopsin, what organism was it derived from, and how does it control activity in a neuron?|77]]
-    - Answer (???)
+    - Review (???)
 - **78** [[What resources are available at the Allen Brain Atlas?|78]]
     - Review (???)
 - **79** [[How can you generate a knock-out mouse?|79]]
