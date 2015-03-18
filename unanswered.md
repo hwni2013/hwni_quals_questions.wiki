@@ -1,4 +1,4 @@
-##### 48 unanswered
+##### 47 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -133,7 +133,5 @@
 
 ### XI. Tools and Methods
 
-- **80** [[How does an extracellular electrode measure spiking of a neuron? How are spikes different when measured extracellularly versus intracellularly?|80]]
-    - Answer (???)
 - **82** [[What is information theory? What does entropy measure? Mutual information? How are these quantities relevant to questions of neural coding? (See: Dayan & Abbott, Chapter 4)|82]]
     - Answer (???)

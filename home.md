@@ -1,4 +1,4 @@
-##### **6**/**28**/**7**/**48** (complete/answered/partial/untouched)
+##### **6**/**29**/**7**/**47** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -196,7 +196,7 @@
 - **79** [[How can you generate a knock-out mouse?|79]]
     - Review (???)
 - **80** [[How does an extracellular electrode measure spiking of a neuron? How are spikes different when measured extracellularly versus intracellularly?|80]]
-    - Answer (???)
+    - Review (???)
 - **81** [[What is 2-photon microscopy, and how is it used to measure population neural activity?|81]]
 - **82** [[What is information theory? What does entropy measure? Mutual information? How are these quantities relevant to questions of neural coding? (See: Dayan & Abbott, Chapter 4)|82]]
     - Answer (???)

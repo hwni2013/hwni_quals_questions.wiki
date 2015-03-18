@@ -1,4 +1,4 @@
-##### 28 answered
+##### 29 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -75,6 +75,8 @@
 - **78** [[What resources are available at the Allen Brain Atlas?|78]]
     - Review (???)
 - **79** [[How can you generate a knock-out mouse?|79]]
+    - Review (???)
+- **80** [[How does an extracellular electrode measure spiking of a neuron? How are spikes different when measured extracellularly versus intracellularly?|80]]
     - Review (???)
 - **83** [[How does fMRI work? What neurovascular mechanisms generate the BOLD signal?|83]]
     - Review (???)
