@@ -1,4 +1,4 @@
-##### **6**/**29**/**7**/**47** (complete/answered/partial/untouched)
+##### **6**/**30**/**6**/**47** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -146,7 +146,7 @@
 - **58** [[What are the different types of sleep and their associated neural substrates? Describe current models for the functions of these different types of sleep.|58]]
     - Answer (???)
 - **59** [[Choose your favorite two frequency bands of cortical oscillations (alpha, beta, gamma, delta, theta). What functions have been proposed to arise from them?|59]]
-    - Answer (???)
+    - Review (???)
 - **60** [[What is spontaneous activity in the nervous system? Is it random? What does it arise from?|60]]
 
 ### IX. Attention and Executive Functions
