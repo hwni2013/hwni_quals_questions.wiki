@@ -1,4 +1,4 @@
-##### 47 unanswered
+##### 46 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -11,8 +11,6 @@
 
 ### I. Sensation
 
-- **3** [[How is the olfactory system organized? How do neural circuits for innate vs. learned olfactory behaviors differ?|3]]
-    - Answer (???)
 - **4** [[What principles determine which sensory inputs are over-represented (magnified) within sensory maps in the brain?|4]]
     - Answer (???)
 - **5** [[What are the different roles of the dorsal and ventral processing streams in extrastriate cortex? What are the major brain areas within these streams? Give examples of neural tuning within these areas.|5]]
