@@ -1,4 +1,4 @@
-##### 32 answered
+##### 33 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -44,6 +44,8 @@
 ### V. Learning and Memory
 
 - **41** [[What is reinforcement learning? How has it been used to understand neural systems involved in decision-making?|41]]
+    - Review (???)
+- **43** [[What are the major structures and mechanisms that mediate fear conditioning and fear extinction? Is extinction a process of forgetting or learning? What is the evidence?|43]]
     - Review (???)
 - **44** [[What are place cells and grid cells, and where are they found? How do these cells implement Tolman’s idea of a cognitive map of space?|44]]
     - Review (???)
