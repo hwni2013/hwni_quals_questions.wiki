@@ -1,4 +1,4 @@
-##### **6**/**33**/**7**/**43** (complete/answered/partial/untouched)
+##### **6**/**34**/**6**/**43** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -105,8 +105,7 @@
 ### VI. Learning and Memory
 
 - **40** [[Define the following types of learning and memory and summarize their neural correlates: working memory, declarative/semantic memory, perceptual learning, procedural learning, episodic memory.|40]]
-    - Answer (???)
-    - declarative memory, perceptual learning, procedural memory, and episodic memory
+    - Review (???)
 - **41** [[What is reinforcement learning? How has it been used to understand neural systems involved in decision-making?|41]]
     - Review (???)
 - **42** [[What is the major circuit in the hippocampus? What functional role has been posited for each hippocampal subfield within this circuit?|42]]

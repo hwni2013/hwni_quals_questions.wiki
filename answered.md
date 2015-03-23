@@ -1,4 +1,4 @@
-##### 33 answered
+##### 34 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -43,6 +43,8 @@
 
 ### V. Learning and Memory
 
+- **40** [[Define the following types of learning and memory and summarize their neural correlates: working memory, declarative/semantic memory, perceptual learning, procedural learning, episodic memory.|40]]
+    - Review (???)
 - **41** [[What is reinforcement learning? How has it been used to understand neural systems involved in decision-making?|41]]
     - Review (???)
 - **43** [[What are the major structures and mechanisms that mediate fear conditioning and fear extinction? Is extinction a process of forgetting or learning? What is the evidence?|43]]
