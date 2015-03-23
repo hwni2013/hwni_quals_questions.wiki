@@ -1,4 +1,4 @@
-##### 7 partial
+##### 6 partial
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -12,8 +12,6 @@
 ### I. Sensation
 
 - **2** [[What were the fundamental findings of Hubel & Wiesel, J. Physiol. 1962?|2]]
-    - Answer (???)
-- **3** [[How is the olfactory system organized? How do neural circuits for innate vs. learned olfactory behaviors differ?|3]]
     - Answer (???)
 
 ### II. Control of Movement

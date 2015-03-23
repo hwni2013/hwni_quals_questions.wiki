@@ -1,4 +1,4 @@
-##### **6**/**30**/**7**/**46** (complete/answered/partial/untouched)
+##### **6**/**31**/**6**/**46** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -16,7 +16,7 @@
 - **2** [[What were the fundamental findings of Hubel & Wiesel, J. Physiol. 1962?|2]]
     - Answer (???)
 - **3** [[How is the olfactory system organized? How do neural circuits for innate vs. learned olfactory behaviors differ?|3]]
-    - Answer (???)
+    - Review (???)
 - **4** [[What principles determine which sensory inputs are over-represented (magnified) within sensory maps in the brain?|4]]
     - Answer (???)
 - **5** [[What are the different roles of the dorsal and ventral processing streams in extrastriate cortex? What are the major brain areas within these streams? Give examples of neural tuning within these areas.|5]]
