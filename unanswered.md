@@ -1,4 +1,4 @@
-##### 44 unanswered
+##### 43 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -73,8 +73,6 @@
 
 ### V. Learning and Memory
 
-- **40** [[Define the following types of learning and memory and summarize their neural correlates: working memory, declarative/semantic memory, perceptual learning, procedural learning, episodic memory.|40]]
-    - Answer (???)
 - **42** [[What is the major circuit in the hippocampus? What functional role has been posited for each hippocampal subfield within this circuit?|42]]
     - Answer (???)
 - **46** [[How you distinguish whether a difference in behavior between two ages is due to an innate developmental program versus learning?|46]]
