@@ -1,4 +1,4 @@
-##### 43 unanswered
+##### 40 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -11,15 +11,11 @@
 
 ### I. Sensation
 
-- **4** [[What principles determine which sensory inputs are over-represented (magnified) within sensory maps in the brain?|4]]
-    - Answer (???)
 - **5** [[What are the different roles of the dorsal and ventral processing streams in extrastriate cortex? What are the major brain areas within these streams? Give examples of neural tuning within these areas.|5]]
     - Answer (???)
 - **6** [[Give two examples of multisensory integration, and explain how they are generated in the brain.|6]]
     - Answer (???)
 - **7** [[Describe how spatial locations coded in a retinotopic coordinate system get transformed into representations based on patterns of muscle movements. What are the reference frames for spatial representations in area V1, lateral intraparietal (LIP) area, and M1?|7]]
-    - Answer (???)
-- **8** [[How do changes in the amount or statistics of sensory experience alter the topography of sensory maps in primary sensory cortex? Describe one example of this process in development and another example in adulthood.|8]]
     - Answer (???)
 - **9** [[What is the problem of invariance in perception and what are some models for how it is solved in the brain?|9]]
     - Answer (???)
@@ -39,8 +35,6 @@
 
 ### III. Neuronal Biophysics
 
-- **18** [[How do K+ channels pass K+ and Rb+ but exclude Na+ and Cs+?|18]]
-    - Answer (???)
 - **19** [[How do ionotropic and metabotropic receptors transduce detection of an extracellular signal into a change in neural activity? Give examples and describe similarities and differences between the receptor classes.|19]]
     - Answer (???)
 - **20** [[What is the structure and mechanism of the voltage sensing apparatus of voltage-gated channels?|20]]
