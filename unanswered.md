@@ -1,4 +1,4 @@
-##### 40 unanswered
+##### 39 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -42,8 +42,6 @@
 - **21** [[What is the mechanism of inactivation of voltage-gated channels that results in transient currents in response to sustained membrane depolarization?|21]]
     - Answer (???)
 - **22** [[What is the ionic basis of the resting potential? Draw an equivalent circuit model of the resting membrane.|22]]
-    - Answer (???)
-- **23** [[What is the ionic basis of the basic features of an action potential?|23]]
     - Answer (???)
 - **24** [[How do electrical signals propagate or dissipate through a dendritic tree?|24]]
     - Answer (???)

@@ -1,4 +1,4 @@
-##### 9 partial
+##### 10 partial
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -26,6 +26,8 @@
 ### III. Neuronal Biophysics
 
 - **18** [[How do K+ channels pass K+ and Rb+ but exclude Na+ and Cs+?|18]]
+    - Answer (???)
+- **23** [[What is the ionic basis of the basic features of an action potential?|23]]
     - Answer (???)
 
 ### IV. Synaptic Transmission and Plasticity

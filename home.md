@@ -1,4 +1,4 @@
-##### **6**/**34**/**9**/**40** (complete/answered/partial/untouched)
+##### **6**/**34**/**10**/**39** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
