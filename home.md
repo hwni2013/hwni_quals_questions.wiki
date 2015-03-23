@@ -1,4 +1,4 @@
-##### **6**/**31**/**6**/**46** (complete/answered/partial/untouched)
+##### **6**/**32**/**6**/**45** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -80,7 +80,7 @@
 - **29** [[Describe how the NMDA receptor functions, and how it implements the Hebbian model of learning at the synaptic level?|29]]
     - Review (???)
 - **30** [[What is homeostatic plasticity?|30]]
-    - Answer (???)
+    - Review (???)
 - **31** [[What are gap junctions, and how do they impact the function of neural networks?|31]]
 
 ### V. Development

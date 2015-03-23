@@ -1,4 +1,4 @@
-##### 31 answered
+##### 32 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -32,6 +32,8 @@
 - **28** [[How is neurotransmitter activity terminated, after its release at a synapse?|28]]
     - Review (???)
 - **29** [[Describe how the NMDA receptor functions, and how it implements the Hebbian model of learning at the synaptic level?|29]]
+    - Review (???)
+- **30** [[What is homeostatic plasticity?|30]]
     - Review (???)
 
 ### IV. Development

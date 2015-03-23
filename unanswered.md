@@ -1,4 +1,4 @@
-##### 46 unanswered
+##### 45 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -54,12 +54,7 @@
 - **24** [[How do electrical signals propagate or dissipate through a dendritic tree?|24]]
     - Answer (???)
 
-### IV. Synaptic Transmission and Plasticity
-
-- **30** [[What is homeostatic plasticity?|30]]
-    - Answer (???)
-
-### V. Development
+### IV. Development
 
 - **32** [[What is a morphogen? How do morphogens generate different cell fates in the spinal cord?|32]]
     - Answer (???)
@@ -76,7 +71,7 @@
 - **38** [[What is adult neurogenesis? Where does it occur in the brain? Describe evidence that adult neurogenesis is involved in different types of learning.|38]]
     - Answer (???)
 
-### VI. Learning and Memory
+### V. Learning and Memory
 
 - **40** [[Define the following types of learning and memory and summarize their neural correlates: working memory, declarative/semantic memory, perceptual learning, procedural learning, episodic memory.|40]]
     - Answer (???)
@@ -87,7 +82,7 @@
 - **46** [[How you distinguish whether a difference in behavior between two ages is due to an innate developmental program versus learning?|46]]
     - Answer (???)
 
-### VII. Neural Networks and Coding
+### VI. Neural Networks and Coding
 
 - **50** [[Give an example of a specific, well-studied neuronal microcircuit and describe how it performs a specific calculation.|50]]
     - Answer (???)
@@ -98,7 +93,7 @@
 - **53** [[A typical cortical neuron receives the vast majority of its synaptic input from other cortical neurons. If each input is roughly Poisson in its firing statistics, then what should the output statistics of the neuron resemble? If this model neuron's output is not Poisson, then propose some possible explanations for how it is that the output of cortical neurons are highly variable despite the many random inputs they receive.|53]]
     - Answer (???)
 
-### VIII. Neuromodulation and Brain State
+### VII. Neuromodulation and Brain State
 
 - **54** [[Describe how circadian rhythms are generated at the cellular level.|54]]
     - Answer (???)
@@ -109,14 +104,14 @@
 - **58** [[What are the different types of sleep and their associated neural substrates? Describe current models for the functions of these different types of sleep.|58]]
     - Answer (???)
 
-### IX. Attention and Executive Functions
+### VIII. Attention and Executive Functions
 
 - **61** [[What are the similarities and differences between endogenous/top-down and exogenous/bottom-up attention? What is known about their anatomical substrates and physiological mechanisms?|61]]
     - Answer (???)
 - **67** [[Is there a specialized neural system for processing social information? What is the evidence for and against such a hypothesis? (See: Adolphs 2003)|67]]
     - Answer (???)
 
-### X. Anatomy and Organization
+### IX. Anatomy and Organization
 
 - **69** [[Many genes are differentially expressed in only a subset of neurons. What are some functional consequences of this molecular specialization of neurons?|69]]
     - Answer (???)
@@ -129,7 +124,7 @@
 - **74** [[What is the minimum wiring length principle, and what organizational features of the nervous system are hypothesized to arise from it?|74]]
     - Answer (???)
 
-### XI. Tools and Methods
+### X. Tools and Methods
 
 - **82** [[What is information theory? What does entropy measure? Mutual information? How are these quantities relevant to questions of neural coding? (See: Dayan & Abbott, Chapter 4)|82]]
     - Answer (???)
