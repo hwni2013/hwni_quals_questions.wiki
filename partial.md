@@ -17,7 +17,7 @@
     - Answer (???)
 - **5** [[What are the different roles of the dorsal and ventral processing streams in extrastriate cortex? What are the major brain areas within these streams? Give examples of neural tuning within these areas.|5]]
     - Answer (???)
-    - details
+    - details on ventral stream
 - **8** [[How do changes in the amount or statistics of sensory experience alter the topography of sensory maps in primary sensory cortex? Describe one example of this process in development and another example in adulthood.|8]]
     - Answer (???)
 
