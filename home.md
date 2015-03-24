@@ -1,4 +1,4 @@
-##### **6**/**34**/**10**/**39** (complete/answered/partial/untouched)
+##### **6**/**34**/**11**/**38** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -21,6 +21,7 @@
     - Answer (???)
 - **5** [[What are the different roles of the dorsal and ventral processing streams in extrastriate cortex? What are the major brain areas within these streams? Give examples of neural tuning within these areas.|5]]
     - Answer (???)
+    - details
 - **6** [[Give two examples of multisensory integration, and explain how they are generated in the brain.|6]]
     - Answer (???)
 - **7** [[Describe how spatial locations coded in a retinotopic coordinate system get transformed into representations based on patterns of muscle movements. What are the reference frames for spatial representations in area V1, lateral intraparietal (LIP) area, and M1?|7]]

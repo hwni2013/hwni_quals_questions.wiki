@@ -1,4 +1,4 @@
-##### 10 partial
+##### 11 partial
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -15,6 +15,9 @@
     - Answer (???)
 - **4** [[What principles determine which sensory inputs are over-represented (magnified) within sensory maps in the brain?|4]]
     - Answer (???)
+- **5** [[What are the different roles of the dorsal and ventral processing streams in extrastriate cortex? What are the major brain areas within these streams? Give examples of neural tuning within these areas.|5]]
+    - Answer (???)
+    - details
 - **8** [[How do changes in the amount or statistics of sensory experience alter the topography of sensory maps in primary sensory cortex? Describe one example of this process in development and another example in adulthood.|8]]
     - Answer (???)
 
