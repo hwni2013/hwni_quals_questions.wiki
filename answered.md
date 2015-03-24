@@ -1,4 +1,4 @@
-##### 34 answered
+##### 35 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -14,6 +14,8 @@
 - **1** [[Describe the signal transduction cascades for sensory detection of light, odors, and tastes in mammals.|1]]
     - Review (???)
 - **3** [[How is the olfactory system organized? How do neural circuits for innate vs. learned olfactory behaviors differ?|3]]
+    - Review (???)
+- **5** [[What are the different roles of the dorsal and ventral processing streams in extrastriate cortex? What are the major brain areas within these streams? Give examples of neural tuning within these areas.|5]]
     - Review (???)
 - **10** [[What are the differences between the neural substrates of conscious versus unconscious processing of stimuli in the environment?|10]]
     - Review (???)
