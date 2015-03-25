@@ -1,4 +1,4 @@
-##### 10 partial
+##### 9 partial
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -11,8 +11,6 @@
 
 ### I. Sensation
 
-- **2** [[What were the fundamental findings of Hubel & Wiesel, J. Physiol. 1962?|2]]
-    - Answer (???)
 - **4** [[What principles determine which sensory inputs are over-represented (magnified) within sensory maps in the brain?|4]]
     - Answer (???)
 - **8** [[How do changes in the amount or statistics of sensory experience alter the topography of sensory maps in primary sensory cortex? Describe one example of this process in development and another example in adulthood.|8]]

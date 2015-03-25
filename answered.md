@@ -1,4 +1,4 @@
-##### 35 answered
+##### 36 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -12,6 +12,8 @@
 ### I. Sensation
 
 - **1** [[Describe the signal transduction cascades for sensory detection of light, odors, and tastes in mammals.|1]]
+    - Review (???)
+- **2** [[What were the fundamental findings of Hubel & Wiesel, J. Physiol. 1962?|2]]
     - Review (???)
 - **3** [[How is the olfactory system organized? How do neural circuits for innate vs. learned olfactory behaviors differ?|3]]
     - Review (???)

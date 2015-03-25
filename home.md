@@ -1,4 +1,4 @@
-##### **6**/**35**/**10**/**38** (complete/answered/partial/untouched)
+##### **6**/**36**/**9**/**38** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -14,7 +14,7 @@
 - **1** [[Describe the signal transduction cascades for sensory detection of light, odors, and tastes in mammals.|1]]
     - Review (???)
 - **2** [[What were the fundamental findings of Hubel & Wiesel, J. Physiol. 1962?|2]]
-    - Answer (???)
+    - Review (???)
 - **3** [[How is the olfactory system organized? How do neural circuits for innate vs. learned olfactory behaviors differ?|3]]
     - Review (???)
 - **4** [[What principles determine which sensory inputs are over-represented (magnified) within sensory maps in the brain?|4]]
