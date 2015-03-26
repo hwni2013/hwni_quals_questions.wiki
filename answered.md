@@ -1,4 +1,4 @@
-##### 36 answered
+##### 37 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -94,6 +94,8 @@
 - **79** [[How can you generate a knock-out mouse?|79]]
     - Review (???)
 - **80** [[How does an extracellular electrode measure spiking of a neuron? How are spikes different when measured extracellularly versus intracellularly?|80]]
+    - Review (???)
+- **82** [[What is information theory? What does entropy measure? Mutual information? How are these quantities relevant to questions of neural coding? (See: Dayan & Abbott, Chapter 4)|82]]
     - Review (???)
 - **83** [[How does fMRI work? What neurovascular mechanisms generate the BOLD signal?|83]]
     - Review (???)

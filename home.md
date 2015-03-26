@@ -1,4 +1,4 @@
-##### **6**/**36**/**10**/**37** (complete/answered/partial/untouched)
+##### **6**/**37**/**9**/**37** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -199,7 +199,7 @@
     - Review (???)
 - **81** [[What is 2-photon microscopy, and how is it used to measure population neural activity?|81]]
 - **82** [[What is information theory? What does entropy measure? Mutual information? How are these quantities relevant to questions of neural coding? (See: Dayan & Abbott, Chapter 4)|82]]
-    - Answer (???)
+    - Review (???)
 - **83** [[How does fMRI work? What neurovascular mechanisms generate the BOLD signal?|83]]
     - Review (???)
 - **84** [[Describe the advantages and disadvantages of each the following experimental methods for cognitive neuroscience studies: PET, EEG, TMS.|84]]
