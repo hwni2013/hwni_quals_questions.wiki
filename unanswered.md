@@ -1,4 +1,4 @@
-##### 37 unanswered
+##### 36 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -11,8 +11,6 @@
 
 ### I. Sensation
 
-- **6** [[Give two examples of multisensory integration, and explain how they are generated in the brain.|6]]
-    - Answer (???)
 - **7** [[Describe how spatial locations coded in a retinotopic coordinate system get transformed into representations based on patterns of muscle movements. What are the reference frames for spatial representations in area V1, lateral intraparietal (LIP) area, and M1?|7]]
     - Answer (???)
 - **9** [[What is the problem of invariance in perception and what are some models for how it is solved in the brain?|9]]
