@@ -1,4 +1,4 @@
-##### 36 unanswered
+##### 35 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -21,8 +21,6 @@
 - **12** [[Describe the key cortical areas and subcortical structures of the motor system. Give an example of how these components contribute to the performance of a simple motor task such as reaching and how they contribute to the performance of a skilled action like playing the piano.|12]]
     - Answer (???)
 - **13** [[How is M1 organized? What features of movement are represented in spiking of M1 neurons?|13]]
-    - Answer (???)
-- **14** [[What are the basal ganglia and their major component circuits? What role do the basal ganglia play in movement and choice of movements? What neurological or psychiatric diseases are caused by basal ganglia dysfunction, and what specific circuits are affected by these diseases?|14]]
     - Answer (???)
 - **15** [[What is a central pattern generator? Choose a well-studied CPG and describe how it functions.|15]]
     - Answer (???)
