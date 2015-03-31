@@ -1,4 +1,4 @@
-##### 10 partial
+##### 9 partial
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -18,8 +18,6 @@
 
 ### II. Control of Movement
 
-- **13** [[How is M1 organized? What features of movement are represented in spiking of M1 neurons?|13]]
-    - Answer (???)
 - **16** [[What is the function of the cerebellum in motor control? Describe the basic microcircuit for integrating sensory cues and motor control signals in the cerebellum.|16]]
     - Answer (???)
 
