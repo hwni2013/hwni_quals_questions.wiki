@@ -1,4 +1,4 @@
-##### 9 partial
+##### 10 partial
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -18,6 +18,8 @@
 
 ### II. Control of Movement
 
+- **15** [[What is a central pattern generator? Choose a well-studied CPG and describe how it functions.|15]]
+    - Answer (???)
 - **16** [[What is the function of the cerebellum in motor control? Describe the basic microcircuit for integrating sensory cues and motor control signals in the cerebellum.|16]]
     - Answer (???)
 

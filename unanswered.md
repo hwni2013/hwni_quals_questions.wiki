@@ -1,4 +1,4 @@
-##### 35 unanswered
+##### 34 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -21,8 +21,6 @@
 - **12** [[Describe the key cortical areas and subcortical structures of the motor system. Give an example of how these components contribute to the performance of a simple motor task such as reaching and how they contribute to the performance of a skilled action like playing the piano.|12]]
     - Answer (???)
 - **13** [[How is M1 organized? What features of movement are represented in spiking of M1 neurons?|13]]
-    - Answer (???)
-- **15** [[What is a central pattern generator? Choose a well-studied CPG and describe how it functions.|15]]
     - Answer (???)
 - **17** [[Describe the major components of a generic brain-machine interface for restoring motor function in a paralyzed person.|17]]
     - Answer (???)
