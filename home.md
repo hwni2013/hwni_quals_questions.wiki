@@ -1,4 +1,4 @@
-##### **6**/**38**/**10**/**35** (complete/answered/partial/untouched)
+##### **6**/**39**/**9**/**35** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -41,7 +41,7 @@
 - **13** [[How is M1 organized? What features of movement are represented in spiking of M1 neurons?|13]]
     - Answer (???)
 - **14** [[What are the basal ganglia and their major component circuits? What role do the basal ganglia play in movement and choice of movements? What neurological or psychiatric diseases are caused by basal ganglia dysfunction, and what specific circuits are affected by these diseases?|14]]
-    - Answer (???)
+    - Review (???)
 - **15** [[What is a central pattern generator? Choose a well-studied CPG and describe how it functions.|15]]
     - Answer (???)
 - **16** [[What is the function of the cerebellum in motor control? Describe the basic microcircuit for integrating sensory cues and motor control signals in the cerebellum.|16]]
