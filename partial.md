@@ -1,4 +1,4 @@
-##### 9 partial
+##### 10 partial
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -18,6 +18,8 @@
 
 ### II. Control of Movement
 
+- **12** [[Describe the key cortical areas and subcortical structures of the motor system. Give an example of how these components contribute to the performance of a simple motor task such as reaching and how they contribute to the performance of a skilled action like playing the piano.|12]]
+    - Answer (???)
 - **16** [[What is the function of the cerebellum in motor control? Describe the basic microcircuit for integrating sensory cues and motor control signals in the cerebellum.|16]]
     - Answer (???)
 
