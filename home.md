@@ -1,4 +1,4 @@
-##### **6**/**42**/**12**/**29** (complete/answered/partial/untouched)
+##### **6**/**43**/**11**/**29** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -58,7 +58,7 @@
 - **20** [[What is the structure and mechanism of the voltage-sensing apparatus of voltage-gated channels?|20]]
     - Answer (???)
 - **21** [[What is the mechanism of inactivation of voltage-gated channels that results in transient currents in response to sustained membrane depolarization?|21]]
-    - Answer (???)
+    - Review (???)
 - **22** [[What is the ionic basis of the resting potential? Draw an equivalent circuit model of the resting membrane.|22]]
     - Answer (???)
 - **23** [[What is the ionic basis of the basic features of an action potential?|23]]
