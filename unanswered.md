@@ -1,4 +1,4 @@
-##### 31 unanswered
+##### 30 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -19,8 +19,6 @@
 ### II. Neuronal Biophysics
 
 - **19** [[How do ionotropic and metabotropic receptors transduce detection of an extracellular signal into a change in neural activity? Give examples and describe similarities and differences between the receptor classes.|19]]
-    - Answer (???)
-- **20** [[What is the structure and mechanism of the voltage-sensing apparatus of voltage-gated channels?|20]]
     - Answer (???)
 - **21** [[What is the mechanism of inactivation of voltage-gated channels that results in transient currents in response to sustained membrane depolarization?|21]]
     - Answer (???)
