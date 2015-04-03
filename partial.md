@@ -1,4 +1,4 @@
-##### 11 partial
+##### 12 partial
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -28,6 +28,8 @@
 - **18** [[How do K+ channels pass K+ and Rb+ but exclude Na+ and Cs+?|18]]
     - Answer (???)
 - **20** [[What is the structure and mechanism of the voltage-sensing apparatus of voltage-gated channels?|20]]
+    - Answer (???)
+- **21** [[What is the mechanism of inactivation of voltage-gated channels that results in transient currents in response to sustained membrane depolarization?|21]]
     - Answer (???)
 - **23** [[What is the ionic basis of the basic features of an action potential?|23]]
     - Answer (???)
