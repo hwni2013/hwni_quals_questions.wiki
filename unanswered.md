@@ -1,4 +1,4 @@
-##### 29 unanswered
+##### 28 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -19,8 +19,6 @@
 ### II. Neuronal Biophysics
 
 - **19** [[How do ionotropic and metabotropic receptors transduce detection of an extracellular signal into a change in neural activity? Give examples and describe similarities and differences between the receptor classes.|19]]
-    - Answer (???)
-- **22** [[What is the ionic basis of the resting potential? Draw an equivalent circuit model of the resting membrane.|22]]
     - Answer (???)
 - **24** [[How do electrical signals propagate or dissipate through a dendritic tree?|24]]
     - Answer (???)
