@@ -1,4 +1,4 @@
-##### 32 unanswered
+##### 31 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -16,12 +16,7 @@
 - **9** [[What is the problem of invariance in perception and what are some models for how it is solved in the brain?|9]]
     - Answer (???)
 
-### II. Control of Movement
-
-- **17** [[Describe the major components of a generic brain-machine interface for restoring motor function in a paralyzed person.|17]]
-    - Answer (???)
-
-### III. Neuronal Biophysics
+### II. Neuronal Biophysics
 
 - **19** [[How do ionotropic and metabotropic receptors transduce detection of an extracellular signal into a change in neural activity? Give examples and describe similarities and differences between the receptor classes.|19]]
     - Answer (???)
@@ -34,7 +29,7 @@
 - **24** [[How do electrical signals propagate or dissipate through a dendritic tree?|24]]
     - Answer (???)
 
-### IV. Development
+### III. Development
 
 - **32** [[What is a morphogen? How do morphogens generate different cell fates in the spinal cord?|32]]
     - Answer (???)
@@ -51,14 +46,14 @@
 - **38** [[What is adult neurogenesis? Where does it occur in the brain? Describe evidence that adult neurogenesis is involved in different types of learning.|38]]
     - Answer (???)
 
-### V. Learning and Memory
+### IV. Learning and Memory
 
 - **42** [[What is the major circuit in the hippocampus? What functional role has been posited for each hippocampal subfield within this circuit?|42]]
     - Answer (???)
 - **46** [[How you distinguish whether a difference in behavior between two ages is due to an innate developmental program versus learning?|46]]
     - Answer (???)
 
-### VI. Neural Networks and Coding
+### V. Neural Networks and Coding
 
 - **50** [[Give an example of a specific, well-studied neuronal microcircuit and describe how it performs a specific calculation.|50]]
     - Answer (???)
@@ -69,7 +64,7 @@
 - **53** [[A typical cortical neuron receives the vast majority of its synaptic input from other cortical neurons. If each input is roughly Poisson in its firing statistics, then what should the output statistics of the neuron resemble? If this model neuron's output is not Poisson, then propose some possible explanations for how it is that the output of cortical neurons are highly variable despite the many random inputs they receive.|53]]
     - Answer (???)
 
-### VII. Neuromodulation and Brain State
+### VI. Neuromodulation and Brain State
 
 - **54** [[Describe how circadian rhythms are generated at the cellular level.|54]]
     - Answer (???)
@@ -80,14 +75,14 @@
 - **58** [[What are the different types of sleep and their associated neural substrates? Describe current models for the functions of these different types of sleep.|58]]
     - Answer (???)
 
-### VIII. Attention and Executive Functions
+### VII. Attention and Executive Functions
 
 - **61** [[What are the similarities and differences between endogenous/top-down and exogenous/bottom-up attention? What is known about their anatomical substrates and physiological mechanisms?|61]]
     - Answer (???)
 - **67** [[Is there a specialized neural system for processing social information? What is the evidence for and against such a hypothesis? (See: Adolphs 2003)|67]]
     - Answer (???)
 
-### IX. Anatomy and Organization
+### VIII. Anatomy and Organization
 
 - **69** [[Many genes are differentially expressed in only a subset of neurons. What are some functional consequences of this molecular specialization of neurons?|69]]
     - Answer (???)

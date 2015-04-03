@@ -1,4 +1,4 @@
-##### 41 answered
+##### 42 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -33,6 +33,8 @@
 - **14** [[What are the basal ganglia and their major component circuits? What role do the basal ganglia play in movement and choice of movements? What neurological or psychiatric diseases are caused by basal ganglia dysfunction, and what specific circuits are affected by these diseases?|14]]
     - Review (???)
 - **15** [[What is a central pattern generator? Choose a well-studied CPG and describe how it functions.|15]]
+    - Review (???)
+- **17** [[Describe the major components of a generic brain-machine interface for restoring motor function in a paralyzed person.|17]]
     - Review (???)
 
 ### III. Neuronal Biophysics

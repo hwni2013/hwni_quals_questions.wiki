@@ -1,4 +1,4 @@
-##### **6**/**41**/**10**/**32** (complete/answered/partial/untouched)
+##### **6**/**42**/**10**/**31** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -47,7 +47,7 @@
 - **16** [[What is the function of the cerebellum in motor control? Describe the basic microcircuit for integrating sensory cues and motor control signals in the cerebellum.|16]]
     - Answer (???)
 - **17** [[Describe the major components of a generic brain-machine interface for restoring motor function in a paralyzed person.|17]]
-    - Answer (???)
+    - Review (???)
 
 ### III. Neuronal Biophysics
 
