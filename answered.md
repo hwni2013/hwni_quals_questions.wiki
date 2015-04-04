@@ -1,4 +1,4 @@
-##### 43 answered
+##### 44 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -40,6 +40,8 @@
 ### III. Neuronal Biophysics
 
 - **21** [[What is the mechanism of inactivation of voltage-gated channels that results in transient currents in response to sustained membrane depolarization?|21]]
+    - Review (???)
+- **22** [[What is the ionic basis of the resting potential? Draw an equivalent circuit model of the resting membrane.|22]]
     - Review (???)
 - **25** [[In computational neuroscience, what is an integrate-and-fire neuron? How does it differ from a real neuron?|25]]
     - Review (???)
