@@ -1,4 +1,4 @@
-##### 11 partial
+##### 12 partial
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -38,17 +38,22 @@
     - Answer (Sean M)
     - explain electrical synapses here; see K&S p178
 
-### V. Neural Networks and Coding
+### V. Development
+
+- **32** [[What is a morphogen? How do morphogens generate different cell fates in the spinal cord?|32]]
+    - Answer (???)
+
+### VI. Neural Networks and Coding
 
 - **49** [[What is population coding? Describe the population coding model proposed by Georgopoulos in the 1980s for M1 control of arm direction.|49]]
     - Answer (???)
 
-### VI. Attention and Executive Functions
+### VII. Attention and Executive Functions
 
 - **62** [[Describe the historical debate on early versus late selection theories of attention. What is the physiological evidence supporting each of these theories? (See: Serences & Kastner 2014)|62]]
     - Answer (???)
 
-### VII. Diseases of the Nervous System
+### VIII. Diseases of the Nervous System
 
 - **87** [[Much of our knowledge of brain function comes from the study of patients with neurological disorders. Give two examples from neuropsychology that have led to important insights into brain organization. Describe limitations or concerns with this method.|87]]
     - Answer (???)

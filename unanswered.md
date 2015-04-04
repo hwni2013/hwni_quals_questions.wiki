@@ -1,4 +1,4 @@
-##### 28 unanswered
+##### 27 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -25,8 +25,6 @@
 
 ### III. Development
 
-- **32** [[What is a morphogen? How do morphogens generate different cell fates in the spinal cord?|32]]
-    - Answer (???)
 - **33** [[Which mechanisms cause offspring from the same precursor cell to take on different cell fates?|33]]
     - Answer (???)
 - **34** [[How do axon guidance molecules direct axons to their targets?|34]]
