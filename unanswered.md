@@ -1,4 +1,4 @@
-##### 22 unanswered
+##### 21 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -59,8 +59,6 @@
 - **54** [[Describe how circadian rhythms are generated at the cellular level.|54]]
     - Answer (???)
 - **55** [[How does neuronal activity alter gene expression? Describe one signaling pathway (and its key components) that transduces activity into transcriptional changes.|55]]
-    - Answer (???)
-- **56** [[Describe the differences between neural and endocrine signaling. What approaches could one apply to uncover neural circuits involved in hormonal regulation of a behavior versus neural control?|56]]
     - Answer (???)
 - **58** [[What are the different types of sleep and their associated neural substrates? Describe current models for the functions of these different types of sleep.|58]]
     - Answer (???)
