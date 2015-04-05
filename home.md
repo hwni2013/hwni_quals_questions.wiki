@@ -1,4 +1,4 @@
-##### **6**/**49**/**13**/**21** (complete/answered/partial/untouched)
+##### **6**/**50**/**12**/**21** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -141,7 +141,7 @@
 - **55** [[How does neuronal activity alter gene expression? Describe one signaling pathway (and its key components) that transduces activity into transcriptional changes.|55]]
     - Answer (???)
 - **56** [[Describe the differences between neural and endocrine signaling. What approaches could one apply to uncover neural circuits involved in hormonal regulation of a behavior versus neural control?|56]]
-    - Answer (???)
+    - Review (???)
 - **57** [[What are the major physiological and cognitive/behavioral functions of the following neuromodulators: acetylcholine, dopamine, serotonin, noradrenaline?|57]]
 - **58** [[What are the different types of sleep and their associated neural substrates? Describe current models for the functions of these different types of sleep.|58]]
     - Answer (???)
