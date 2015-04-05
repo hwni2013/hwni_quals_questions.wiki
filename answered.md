@@ -1,4 +1,4 @@
-##### 44 answered
+##### 49 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -59,6 +59,8 @@
 
 ### V. Development
 
+- **34** [[How do axon guidance molecules direct axons to their targets?|34]]
+    - Review (???)
 - **39** [[What has resting-state fMRI research revealed about the development of large-scale brain networks in humans?|39]]
     - Review (???)
 
@@ -95,7 +97,15 @@
 
 - **68** [[What are the basic functions of glia and mechanisms of gliotransmission?|68]]
     - Review (???)
+- **70** [[What is the neuro-vascular unit? What are the components and regulation of blood-brain- barrier function? How does blood-brain-barrier function affect neural excitability?|70]]
+    - Review (???)
 - **71** [[Describe the major divisions and functions of the peripheral nervous system.|71]]
+    - Review (???)
+- **72** [[How does the peripheral nervous system regenerate after damage? Why is regeneration much more limited in the central nervous system?|72]]
+    - Review (???)
+- **73** [[Beginning with Vernon Mountcastle, give three examples of columnar organization in different cortical areas.|73]]
+    - Review (???)
+- **74** [[What is the minimum wiring length principle, and what organizational features of the nervous system are hypothesized to arise from it?|74]]
     - Review (???)
 - **75** [[Is the frontal cortex organized hierarchically in a similar fashion to the visual cortex? More generally, what evidence is used to demonstrate hierarchy of brain areas?|75]]
     - Review (???)

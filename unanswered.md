@@ -1,4 +1,4 @@
-##### 27 unanswered
+##### 22 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -26,8 +26,6 @@
 ### III. Development
 
 - **33** [[Which mechanisms cause offspring from the same precursor cell to take on different cell fates?|33]]
-    - Answer (???)
-- **34** [[How do axon guidance molecules direct axons to their targets?|34]]
     - Answer (???)
 - **35** [[How is the synapse at the vertebrate neuromuscular junction specified?|35]]
     - Answer (???)
@@ -77,12 +75,4 @@
 ### VIII. Anatomy and Organization
 
 - **69** [[Many genes are differentially expressed in only a subset of neurons. What are some functional consequences of this molecular specialization of neurons?|69]]
-    - Answer (???)
-- **70** [[What is the neuro-vascular unit? What are the components and regulation of blood-brain- barrier function? How does blood-brain-barrier function affect neural excitability?|70]]
-    - Answer (???)
-- **72** [[How does the peripheral nervous system regenerate after damage? Why is regeneration much more limited in the central nervous system?|72]]
-    - Answer (???)
-- **73** [[Beginning with Vernon Mountcastle, give three examples of columnar organization in different cortical areas.|73]]
-    - Answer (???)
-- **74** [[What is the minimum wiring length principle, and what organizational features of the nervous system are hypothesized to arise from it?|74]]
     - Answer (???)

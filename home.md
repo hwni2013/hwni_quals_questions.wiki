@@ -1,4 +1,4 @@
-##### **6**/**44**/**12**/**27** (complete/answered/partial/untouched)
+##### **6**/**49**/**12**/**22** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -90,7 +90,7 @@
 - **33** [[Which mechanisms cause offspring from the same precursor cell to take on different cell fates?|33]]
     - Answer (???)
 - **34** [[How do axon guidance molecules direct axons to their targets?|34]]
-    - Answer (???)
+    - Review (???)
 - **35** [[How is the synapse at the vertebrate neuromuscular junction specified?|35]]
     - Answer (???)
 - **36** [[Give an example of a wiring process mediated by an activity-dependent competitive mechanism.|36]]
@@ -173,15 +173,15 @@
 - **69** [[Many genes are differentially expressed in only a subset of neurons. What are some functional consequences of this molecular specialization of neurons?|69]]
     - Answer (???)
 - **70** [[What is the neuro-vascular unit? What are the components and regulation of blood-brain- barrier function? How does blood-brain-barrier function affect neural excitability?|70]]
-    - Answer (???)
+    - Review (???)
 - **71** [[Describe the major divisions and functions of the peripheral nervous system.|71]]
     - Review (???)
 - **72** [[How does the peripheral nervous system regenerate after damage? Why is regeneration much more limited in the central nervous system?|72]]
-    - Answer (???)
+    - Review (???)
 - **73** [[Beginning with Vernon Mountcastle, give three examples of columnar organization in different cortical areas.|73]]
-    - Answer (???)
+    - Review (???)
 - **74** [[What is the minimum wiring length principle, and what organizational features of the nervous system are hypothesized to arise from it?|74]]
-    - Answer (???)
+    - Review (???)
 - **75** [[Is the frontal cortex organized hierarchically in a similar fashion to the visual cortex? More generally, what evidence is used to demonstrate hierarchy of brain areas?|75]]
     - Review (???)
 - **76** [[Name two brain areas thought to be involved in language. What roles they seem to play?|76]]
