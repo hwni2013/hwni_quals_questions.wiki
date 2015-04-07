@@ -1,4 +1,4 @@
-##### 12 partial
+##### 13 partial
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -43,17 +43,23 @@
 - **32** [[What is a morphogen? How do morphogens generate different cell fates in the spinal cord?|32]]
     - Answer (???)
 
-### VI. Neural Networks and Coding
+### VI. Learning and Memory
+
+- **42** [[What is the major circuit in the hippocampus? What functional role has been posited for each hippocampal subfield within this circuit?|42]]
+    - Answer (???)
+    - Finish the functional roles of the three regions.
+
+### VII. Neural Networks and Coding
 
 - **49** [[What is population coding? Describe the population coding model proposed by Georgopoulos in the 1980s for M1 control of arm direction.|49]]
     - Answer (???)
 
-### VII. Attention and Executive Functions
+### VIII. Attention and Executive Functions
 
 - **62** [[Describe the historical debate on early versus late selection theories of attention. What is the physiological evidence supporting each of these theories? (See: Serences & Kastner 2014)|62]]
     - Answer (???)
 
-### VIII. Diseases of the Nervous System
+### IX. Diseases of the Nervous System
 
 - **87** [[Much of our knowledge of brain function comes from the study of patients with neurological disorders. Give two examples from neuropsychology that have led to important insights into brain organization. Describe limitations or concerns with this method.|87]]
     - Answer (???)

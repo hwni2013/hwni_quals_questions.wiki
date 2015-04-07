@@ -1,4 +1,4 @@
-##### **6**/**50**/**12**/**21** (complete/answered/partial/untouched)
+##### **6**/**50**/**13**/**20** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -110,6 +110,7 @@
     - Review (???)
 - **42** [[What is the major circuit in the hippocampus? What functional role has been posited for each hippocampal subfield within this circuit?|42]]
     - Answer (???)
+    - Finish the functional roles of the three regions.
 - **43** [[What are the major structures and mechanisms that mediate fear conditioning and fear extinction? Is extinction a process of forgetting or learning? What is the evidence?|43]]
     - Review (???)
 - **44** [[What are place cells and grid cells, and where are they found? How do these cells implement Tolman’s idea of a cognitive map of space?|44]]

@@ -1,4 +1,4 @@
-##### 21 unanswered
+##### 20 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -38,8 +38,6 @@
 
 ### IV. Learning and Memory
 
-- **42** [[What is the major circuit in the hippocampus? What functional role has been posited for each hippocampal subfield within this circuit?|42]]
-    - Answer (???)
 - **46** [[How you distinguish whether a difference in behavior between two ages is due to an innate developmental program versus learning?|46]]
     - Answer (???)
 
