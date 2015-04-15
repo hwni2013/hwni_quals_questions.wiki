@@ -1,4 +1,4 @@
-##### 50 answered
+##### 51 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -77,14 +77,19 @@
 - **45** [[What is a Hopfield network (also known as an 'attractor neural network')? Explain the principle by which memories are stored in such networks.|45]]
     - Review (???)
 
-### VII. Neuromodulation and Brain State
+### VII. Neural Networks and Coding
+
+- **53** [[A typical cortical neuron receives the vast majority of its synaptic input from other cortical neurons. If each input is roughly Poisson in its firing statistics, then what should the output statistics of the neuron resemble? If this model neuron's output is not Poisson, then propose some possible explanations for how it is that the output of cortical neurons are highly variable despite the many random inputs they receive.|53]]
+    - Review (???)
+
+### VIII. Neuromodulation and Brain State
 
 - **56** [[Describe the differences between neural and endocrine signaling. What approaches could one apply to uncover neural circuits involved in hormonal regulation of a behavior versus neural control?|56]]
     - Review (???)
 - **59** [[Choose your favorite two frequency bands of cortical oscillations (alpha, beta, gamma, delta, theta). What functions have been proposed to arise from them?|59]]
     - Review (???)
 
-### VIII. Attention and Executive Functions
+### IX. Attention and Executive Functions
 
 - **63** [[What is the role of the amygdala? Describe the standard view and more recent alternative views and provide evidence from non-human animal and human neuroscience studies.|63]]
     - Review (???)
@@ -95,7 +100,7 @@
 - **66** [[Describe the roles believed to be played by (i) orbital frontal cortex and (ii) ventromedial prefrontal cortex in emotional processing, giving evidence from primate (human and/or non- human) neuroscience studies.|66]]
     - Review (???)
 
-### IX. Anatomy and Organization
+### X. Anatomy and Organization
 
 - **68** [[What are the basic functions of glia and mechanisms of gliotransmission?|68]]
     - Review (???)
@@ -114,7 +119,7 @@
 - **76** [[Name two brain areas thought to be involved in language. What roles they seem to play?|76]]
     - Review (???)
 
-### X. Tools and Methods
+### XI. Tools and Methods
 
 - **77** [[What is channelrhodopsin, what organism was it derived from, and how does it control activity in a neuron?|77]]
     - Review (???)
@@ -131,7 +136,7 @@
 - **84** [[Describe the advantages and disadvantages of each the following experimental methods for cognitive neuroscience studies: PET, EEG, TMS.|84]]
     - Review (???)
 
-### XI. Diseases of the Nervous System
+### XII. Diseases of the Nervous System
 
 - **85** [[Explain what is meant by templated protein misfolding (seeded protein misfolding). Give some examples of the role of this process in neurological disease.|85]]
     - Review (???)
@@ -140,7 +145,7 @@
 - **88** [[What is the neurobiological basis for addiction?|88]]
     - Review (???)
 
-### XII. History
+### XIII. History
 
 - **89** [[For each of these Nobel Prizes, what was the major discovery associated with each? Faculty will choose 3 to examine. i) Golgi & Ramon y Cajal; ii) Sherrington & Adrian; iii) Hodgkin & Huxley; iv) Dale & Loewi; v) Eccles; vi) Katz, Axelrod & von Euler; vii) Hubel, Wiesel, and Sperry; xiii) Neher & Sakmann; ix) Axel & Buck; x) Mansfield & Lauterbur; xi) Greengard, Kandel, and Carlsson; xii) Rothman, Schekman, and Sudhof; xiii) O'Keefe, Moser, and Moser|89]]
     - Review (???)
