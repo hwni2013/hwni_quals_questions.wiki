@@ -1,4 +1,4 @@
-##### 18 unanswered
+##### 17 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -30,8 +30,6 @@
 - **35** [[How is the synapse at the vertebrate neuromuscular junction specified?|35]]
     - Answer (???)
 - **36** [[Give an example of a wiring process mediated by an activity-dependent competitive mechanism.|36]]
-    - Answer (???)
-- **38** [[What is adult neurogenesis? Where does it occur in the brain? Describe evidence that adult neurogenesis is involved in different types of learning.|38]]
     - Answer (???)
 
 ### IV. Learning and Memory
