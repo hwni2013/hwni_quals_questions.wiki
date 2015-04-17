@@ -1,4 +1,4 @@
-##### 14 partial
+##### 15 partial
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -59,6 +59,8 @@
 ### VIII. Attention and Executive Functions
 
 - **62** [[Describe the historical debate on early versus late selection theories of attention. What is the physiological evidence supporting each of these theories? (See: Serences & Kastner 2014)|62]]
+    - Answer (???)
+- **67** [[Is there a specialized neural system for processing social information? What is the evidence for and against such a hypothesis? (See: Adolphs 2003)|67]]
     - Answer (???)
 
 ### IX. Diseases of the Nervous System

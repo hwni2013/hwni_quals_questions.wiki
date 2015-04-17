@@ -1,4 +1,4 @@
-##### 17 unanswered
+##### 16 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -58,8 +58,6 @@
 ### VII. Attention and Executive Functions
 
 - **61** [[What are the similarities and differences between endogenous/top-down and exogenous/bottom-up attention? What is known about their anatomical substrates and physiological mechanisms?|61]]
-    - Answer (???)
-- **67** [[Is there a specialized neural system for processing social information? What is the evidence for and against such a hypothesis? (See: Adolphs 2003)|67]]
     - Answer (???)
 
 ### VIII. Anatomy and Organization
