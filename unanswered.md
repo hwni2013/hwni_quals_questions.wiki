@@ -1,4 +1,4 @@
-##### 16 unanswered
+##### 15 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -32,12 +32,7 @@
 - **36** [[Give an example of a wiring process mediated by an activity-dependent competitive mechanism.|36]]
     - Answer (???)
 
-### IV. Learning and Memory
-
-- **46** [[How you distinguish whether a difference in behavior between two ages is due to an innate developmental program versus learning?|46]]
-    - Answer (???)
-
-### V. Neural Networks and Coding
+### IV. Neural Networks and Coding
 
 - **50** [[Give an example of a specific, well-studied neuronal microcircuit and describe how it performs a specific calculation.|50]]
     - Answer (???)
@@ -46,7 +41,7 @@
 - **52** [[Describe how the receptive field of a visual cortical neuron is measured using reverse correlation or similar approaches. Qualitatively, how well does this description account for the response properties of a typical neuron in V1? V2? MT? IT?|52]]
     - Answer (???)
 
-### VI. Neuromodulation and Brain State
+### V. Neuromodulation and Brain State
 
 - **54** [[Describe how circadian rhythms are generated at the cellular level.|54]]
     - Answer (???)
@@ -55,12 +50,12 @@
 - **58** [[What are the different types of sleep and their associated neural substrates? Describe current models for the functions of these different types of sleep.|58]]
     - Answer (???)
 
-### VII. Attention and Executive Functions
+### VI. Attention and Executive Functions
 
 - **61** [[What are the similarities and differences between endogenous/top-down and exogenous/bottom-up attention? What is known about their anatomical substrates and physiological mechanisms?|61]]
     - Answer (???)
 
-### VIII. Anatomy and Organization
+### VII. Anatomy and Organization
 
 - **69** [[Many genes are differentially expressed in only a subset of neurons. What are some functional consequences of this molecular specialization of neurons?|69]]
     - Answer (???)

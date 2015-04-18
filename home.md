@@ -1,4 +1,4 @@
-##### **6**/**53**/**14**/**16** (complete/answered/partial/untouched)
+##### **6**/**54**/**14**/**15** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -118,7 +118,7 @@
 - **45** [[What is a Hopfield network (also known as an 'attractor neural network')? Explain the principle by which memories are stored in such networks.|45]]
     - Review (???)
 - **46** [[How you distinguish whether a difference in behavior between two ages is due to an innate developmental program versus learning?|46]]
-    - Answer (???)
+    - Review (???)
 
 ### VII. Neural Networks and Coding
 
