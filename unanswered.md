@@ -1,4 +1,4 @@
-##### 15 unanswered
+##### 14 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -50,12 +50,7 @@
 - **58** [[What are the different types of sleep and their associated neural substrates? Describe current models for the functions of these different types of sleep.|58]]
     - Answer (???)
 
-### VI. Attention and Executive Functions
-
-- **61** [[What are the similarities and differences between endogenous/top-down and exogenous/bottom-up attention? What is known about their anatomical substrates and physiological mechanisms?|61]]
-    - Answer (???)
-
-### VII. Anatomy and Organization
+### VI. Anatomy and Organization
 
 - **69** [[Many genes are differentially expressed in only a subset of neurons. What are some functional consequences of this molecular specialization of neurons?|69]]
     - Answer (???)

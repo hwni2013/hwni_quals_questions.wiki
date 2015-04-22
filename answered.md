@@ -1,4 +1,4 @@
-##### 54 answered
+##### 55 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -95,6 +95,8 @@
 
 ### IX. Attention and Executive Functions
 
+- **61** [[What are the similarities and differences between endogenous/top-down and exogenous/bottom-up attention? What is known about their anatomical substrates and physiological mechanisms?|61]]
+    - Review (???)
 - **63** [[What is the role of the amygdala? Describe the standard view and more recent alternative views and provide evidence from non-human animal and human neuroscience studies.|63]]
     - Review (???)
 - **64** [[What is meant by the ‘value’ of a stimulus in decision-making, and how is this represented in the nervous system?|64]]
