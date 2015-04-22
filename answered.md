@@ -1,4 +1,4 @@
-##### 56 answered
+##### 57 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -88,6 +88,8 @@
 
 ### VIII. Neuromodulation and Brain State
 
+- **54** [[Describe how circadian rhythms are generated at the cellular level.|54]]
+    - Review (???)
 - **56** [[Describe the differences between neural and endocrine signaling. What approaches could one apply to uncover neural circuits involved in hormonal regulation of a behavior versus neural control?|56]]
     - Review (???)
 - **58** [[What are the different types of sleep and their associated neural substrates? Describe current models for the functions of these different types of sleep.|58]]

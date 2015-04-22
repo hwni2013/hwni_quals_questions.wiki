@@ -1,4 +1,4 @@
-##### 13 unanswered
+##### 12 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -43,8 +43,6 @@
 
 ### V. Neuromodulation and Brain State
 
-- **54** [[Describe how circadian rhythms are generated at the cellular level.|54]]
-    - Answer (???)
 - **55** [[How does neuronal activity alter gene expression? Describe one signaling pathway (and its key components) that transduces activity into transcriptional changes.|55]]
     - Answer (???)
 
