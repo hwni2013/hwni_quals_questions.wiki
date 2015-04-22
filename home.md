@@ -1,4 +1,4 @@
-##### **6**/**55**/**14**/**14** (complete/answered/partial/untouched)
+##### **6**/**56**/**14**/**13** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -145,7 +145,7 @@
     - Review (???)
 - **57** [[What are the major physiological and cognitive/behavioral functions of the following neuromodulators: acetylcholine, dopamine, serotonin, noradrenaline?|57]]
 - **58** [[What are the different types of sleep and their associated neural substrates? Describe current models for the functions of these different types of sleep.|58]]
-    - Answer (???)
+    - Review (???)
 - **59** [[Choose your favorite two frequency bands of cortical oscillations (alpha, beta, gamma, delta, theta). What functions have been proposed to arise from them?|59]]
     - Review (???)
 - **60** [[What is spontaneous activity in the nervous system? Is it random? What does it arise from?|60]]

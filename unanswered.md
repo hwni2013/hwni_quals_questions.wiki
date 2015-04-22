@@ -1,4 +1,4 @@
-##### 14 unanswered
+##### 13 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -46,8 +46,6 @@
 - **54** [[Describe how circadian rhythms are generated at the cellular level.|54]]
     - Answer (???)
 - **55** [[How does neuronal activity alter gene expression? Describe one signaling pathway (and its key components) that transduces activity into transcriptional changes.|55]]
-    - Answer (???)
-- **58** [[What are the different types of sleep and their associated neural substrates? Describe current models for the functions of these different types of sleep.|58]]
     - Answer (???)
 
 ### VI. Anatomy and Organization
