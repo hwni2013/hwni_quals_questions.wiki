@@ -1,4 +1,4 @@
-##### 60 answered
+##### 61 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -85,6 +85,8 @@
 
 ### VII. Neural Networks and Coding
 
+- **50** [[Give an example of a specific, well-studied neuronal microcircuit and describe how it performs a specific calculation.|50]]
+    - Review (???)
 - **51** [[Draw a neural circuit representing feedforward inhibition and one representing lateral inhibition. What are the major computational roles of these circuit motifs?|51]]
     - Review (???)
 - **53** [[A typical cortical neuron receives the vast majority of its synaptic input from other cortical neurons. If each input is roughly Poisson in its firing statistics, then what should the output statistics of the neuron resemble? If this model neuron's output is not Poisson, then propose some possible explanations for how it is that the output of cortical neurons are highly variable despite the many random inputs they receive.|53]]
