@@ -1,4 +1,4 @@
-##### 9 unanswered
+##### 8 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -33,8 +33,6 @@
 ### IV. Neural Networks and Coding
 
 - **50** [[Give an example of a specific, well-studied neuronal microcircuit and describe how it performs a specific calculation.|50]]
-    - Answer (???)
-- **51** [[Draw a neural circuit representing feedforward inhibition and one representing lateral inhibition. What are the major computational roles of these circuit motifs?|51]]
     - Answer (???)
 - **52** [[Describe how the receptive field of a visual cortical neuron is measured using reverse correlation or similar approaches. Qualitatively, how well does this description account for the response properties of a typical neuron in V1? V2? MT? IT?|52]]
     - Answer (???)
