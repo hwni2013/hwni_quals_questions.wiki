@@ -1,4 +1,4 @@
-##### 13 complete
+##### 14 complete
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -29,6 +29,7 @@
 
 ### V. Tools and Methods
 
+- **77** [[What is channelrhodopsin, what organism was it derived from, and how does it control activity in a neuron?|77]]
 - **78** [[What resources are available at the Allen Brain Atlas?|78]]
 - **79** [[How can you generate a knock-out mouse?|79]]
 - **80** [[How does an extracellular electrode measure spiking of a neuron? How are spikes different when measured extracellularly versus intracellularly?|80]]

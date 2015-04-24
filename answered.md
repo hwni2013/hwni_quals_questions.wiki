@@ -1,4 +1,4 @@
-##### 56 answered
+##### 55 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -141,12 +141,7 @@
 - **76** [[Name two brain areas thought to be involved in language. What roles they seem to play?|76]]
     - Review (???)
 
-### XI. Tools and Methods
-
-- **77** [[What is channelrhodopsin, what organism was it derived from, and how does it control activity in a neuron?|77]]
-    - Review (???)
-
-### XII. Diseases of the Nervous System
+### XI. Diseases of the Nervous System
 
 - **85** [[Explain what is meant by templated protein misfolding (seeded protein misfolding). Give some examples of the role of this process in neurological disease.|85]]
     - Review (???)
@@ -155,7 +150,7 @@
 - **88** [[What is the neurobiological basis for addiction?|88]]
     - Review (???)
 
-### XIII. History
+### XII. History
 
 - **89** [[For each of these Nobel Prizes, what was the major discovery associated with each? Faculty will choose 3 to examine. i) Golgi & Ramon y Cajal; ii) Sherrington & Adrian; iii) Hodgkin & Huxley; iv) Dale & Loewi; v) Eccles; vi) Katz, Axelrod & von Euler; vii) Hubel, Wiesel, and Sperry; xiii) Neher & Sakmann; ix) Axel & Buck; x) Mansfield & Lauterbur; xi) Greengard, Kandel, and Carlsson; xii) Rothman, Schekman, and Sudhof; xiii) O'Keefe, Moser, and Moser|89]]
     - Review (???)
