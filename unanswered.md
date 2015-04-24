@@ -1,4 +1,4 @@
-##### 7 unanswered
+##### 6 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -26,8 +26,6 @@
 - **33** [[Which mechanisms cause offspring from the same precursor cell to take on different cell fates?|33]]
     - Answer (???)
 - **35** [[How is the synapse at the vertebrate neuromuscular junction specified?|35]]
-    - Answer (???)
-- **36** [[Give an example of a wiring process mediated by an activity-dependent competitive mechanism.|36]]
     - Answer (???)
 
 ### IV. Neural Networks and Coding

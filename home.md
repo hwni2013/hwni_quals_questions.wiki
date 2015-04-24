@@ -1,4 +1,4 @@
-##### **7**/**61**/**14**/**7** (complete/answered/partial/untouched)
+##### **7**/**62**/**14**/**6** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -94,7 +94,7 @@
 - **35** [[How is the synapse at the vertebrate neuromuscular junction specified?|35]]
     - Answer (???)
 - **36** [[Give an example of a wiring process mediated by an activity-dependent competitive mechanism.|36]]
-    - Answer (???)
+    - Review (???)
 - **37** [[What is the evidence for and against the existence of critical periods in brain development?|37]]
     - Review (???)
 - **38** [[What is adult neurogenesis? Where does it occur in the brain? Describe evidence that adult neurogenesis is involved in different types of learning.|38]]
