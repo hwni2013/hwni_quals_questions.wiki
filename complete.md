@@ -1,4 +1,4 @@
-##### 15 complete
+##### 16 complete
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -26,6 +26,7 @@
 ### IV. Anatomy and Organization
 
 - **70** [[What is the neuro-vascular unit? What are the components and regulation of blood-brain- barrier function? How does blood-brain-barrier function affect neural excitability?|70]]
+- **73** [[Beginning with Vernon Mountcastle, give three examples of columnar organization in different cortical areas.|73]]
 - **74** [[What is the minimum wiring length principle, and what organizational features of the nervous system are hypothesized to arise from it?|74]]
 
 ### V. Tools and Methods
