@@ -1,4 +1,4 @@
-##### **7**/**62**/**14**/**6** (complete/answered/partial/untouched)
+##### **13**/**56**/**14**/**6** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -192,18 +192,12 @@
 - **77** [[What is channelrhodopsin, what organism was it derived from, and how does it control activity in a neuron?|77]]
     - Review (???)
 - **78** [[What resources are available at the Allen Brain Atlas?|78]]
-    - Review (???)
 - **79** [[How can you generate a knock-out mouse?|79]]
-    - Review (???)
 - **80** [[How does an extracellular electrode measure spiking of a neuron? How are spikes different when measured extracellularly versus intracellularly?|80]]
-    - Review (???)
 - **81** [[What is 2-photon microscopy, and how is it used to measure population neural activity?|81]]
 - **82** [[What is information theory? What does entropy measure? Mutual information? How are these quantities relevant to questions of neural coding? (See: Dayan & Abbott, Chapter 4)|82]]
-    - Review (???)
 - **83** [[How does fMRI work? What neurovascular mechanisms generate the BOLD signal?|83]]
-    - Review (???)
 - **84** [[Describe the advantages and disadvantages of each the following experimental methods for cognitive neuroscience studies: PET, EEG, TMS.|84]]
-    - Review (???)
 
 ### XII. Diseases of the Nervous System
 

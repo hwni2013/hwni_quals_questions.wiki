@@ -1,4 +1,4 @@
-##### 7 complete
+##### 13 complete
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -29,4 +29,10 @@
 
 ### V. Tools and Methods
 
+- **78** [[What resources are available at the Allen Brain Atlas?|78]]
+- **79** [[How can you generate a knock-out mouse?|79]]
+- **80** [[How does an extracellular electrode measure spiking of a neuron? How are spikes different when measured extracellularly versus intracellularly?|80]]
 - **81** [[What is 2-photon microscopy, and how is it used to measure population neural activity?|81]]
+- **82** [[What is information theory? What does entropy measure? Mutual information? How are these quantities relevant to questions of neural coding? (See: Dayan & Abbott, Chapter 4)|82]]
+- **83** [[How does fMRI work? What neurovascular mechanisms generate the BOLD signal?|83]]
+- **84** [[Describe the advantages and disadvantages of each the following experimental methods for cognitive neuroscience studies: PET, EEG, TMS.|84]]
