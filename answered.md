@@ -1,4 +1,4 @@
-##### 53 answered
+##### 52 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -129,8 +129,6 @@
 - **69** [[Many genes are differentially expressed in only a subset of neurons. What are some functional consequences of this molecular specialization of neurons?|69]]
     - Review (???)
 - **71** [[Describe the major divisions and functions of the peripheral nervous system.|71]]
-    - Review (???)
-- **72** [[How does the peripheral nervous system regenerate after damage? Why is regeneration much more limited in the central nervous system?|72]]
     - Review (???)
 - **75** [[Is the frontal cortex organized hierarchically in a similar fashion to the visual cortex? More generally, what evidence is used to demonstrate hierarchy of brain areas?|75]]
     - Review (???)
