@@ -1,4 +1,4 @@
-##### **6**/**57**/**14**/**12** (complete/answered/partial/untouched)
+##### **7**/**59**/**14**/**9** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -64,7 +64,7 @@
 - **23** [[What is the ionic basis of the basic features of an action potential?|23]]
     - Answer (???)
 - **24** [[How do electrical signals propagate or dissipate through a dendritic tree?|24]]
-    - Answer (???)
+    - Review (???)
 - **25** [[In computational neuroscience, what is an integrate-and-fire neuron? How does it differ from a real neuron?|25]]
     - Review (???)
 
@@ -140,7 +140,7 @@
 - **54** [[Describe how circadian rhythms are generated at the cellular level.|54]]
     - Review (???)
 - **55** [[How does neuronal activity alter gene expression? Describe one signaling pathway (and its key components) that transduces activity into transcriptional changes.|55]]
-    - Answer (???)
+    - Review (???)
 - **56** [[Describe the differences between neural and endocrine signaling. What approaches could one apply to uncover neural circuits involved in hormonal regulation of a behavior versus neural control?|56]]
     - Review (???)
 - **57** [[What are the major physiological and cognitive/behavioral functions of the following neuromodulators: acetylcholine, dopamine, serotonin, noradrenaline?|57]]
@@ -172,9 +172,8 @@
 - **68** [[What are the basic functions of glia and mechanisms of gliotransmission?|68]]
     - Review (???)
 - **69** [[Many genes are differentially expressed in only a subset of neurons. What are some functional consequences of this molecular specialization of neurons?|69]]
-    - Answer (???)
-- **70** [[What is the neuro-vascular unit? What are the components and regulation of blood-brain- barrier function? How does blood-brain-barrier function affect neural excitability?|70]]
     - Review (???)
+- **70** [[What is the neuro-vascular unit? What are the components and regulation of blood-brain- barrier function? How does blood-brain-barrier function affect neural excitability?|70]]
 - **71** [[Describe the major divisions and functions of the peripheral nervous system.|71]]
     - Review (???)
 - **72** [[How does the peripheral nervous system regenerate after damage? Why is regeneration much more limited in the central nervous system?|72]]

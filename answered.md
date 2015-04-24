@@ -1,4 +1,4 @@
-##### 57 answered
+##### 59 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -42,6 +42,8 @@
 - **21** [[What is the mechanism of inactivation of voltage-gated channels that results in transient currents in response to sustained membrane depolarization?|21]]
     - Review (???)
 - **22** [[What is the ionic basis of the resting potential? Draw an equivalent circuit model of the resting membrane.|22]]
+    - Review (???)
+- **24** [[How do electrical signals propagate or dissipate through a dendritic tree?|24]]
     - Review (???)
 - **25** [[In computational neuroscience, what is an integrate-and-fire neuron? How does it differ from a real neuron?|25]]
     - Review (???)
@@ -90,6 +92,8 @@
 
 - **54** [[Describe how circadian rhythms are generated at the cellular level.|54]]
     - Review (???)
+- **55** [[How does neuronal activity alter gene expression? Describe one signaling pathway (and its key components) that transduces activity into transcriptional changes.|55]]
+    - Review (???)
 - **56** [[Describe the differences between neural and endocrine signaling. What approaches could one apply to uncover neural circuits involved in hormonal regulation of a behavior versus neural control?|56]]
     - Review (???)
 - **58** [[What are the different types of sleep and their associated neural substrates? Describe current models for the functions of these different types of sleep.|58]]
@@ -116,7 +120,7 @@
 
 - **68** [[What are the basic functions of glia and mechanisms of gliotransmission?|68]]
     - Review (???)
-- **70** [[What is the neuro-vascular unit? What are the components and regulation of blood-brain- barrier function? How does blood-brain-barrier function affect neural excitability?|70]]
+- **69** [[Many genes are differentially expressed in only a subset of neurons. What are some functional consequences of this molecular specialization of neurons?|69]]
     - Review (???)
 - **71** [[Describe the major divisions and functions of the peripheral nervous system.|71]]
     - Review (???)

@@ -1,4 +1,4 @@
-##### 12 unanswered
+##### 9 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -20,8 +20,6 @@
 
 - **19** [[How do ionotropic and metabotropic receptors transduce detection of an extracellular signal into a change in neural activity? Give examples and describe similarities and differences between the receptor classes.|19]]
     - Answer (???)
-- **24** [[How do electrical signals propagate or dissipate through a dendritic tree?|24]]
-    - Answer (???)
 
 ### III. Development
 
@@ -39,14 +37,4 @@
 - **51** [[Draw a neural circuit representing feedforward inhibition and one representing lateral inhibition. What are the major computational roles of these circuit motifs?|51]]
     - Answer (???)
 - **52** [[Describe how the receptive field of a visual cortical neuron is measured using reverse correlation or similar approaches. Qualitatively, how well does this description account for the response properties of a typical neuron in V1? V2? MT? IT?|52]]
-    - Answer (???)
-
-### V. Neuromodulation and Brain State
-
-- **55** [[How does neuronal activity alter gene expression? Describe one signaling pathway (and its key components) that transduces activity into transcriptional changes.|55]]
-    - Answer (???)
-
-### VI. Anatomy and Organization
-
-- **69** [[Many genes are differentially expressed in only a subset of neurons. What are some functional consequences of this molecular specialization of neurons?|69]]
     - Answer (???)
