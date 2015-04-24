@@ -1,4 +1,4 @@
-##### 55 answered
+##### 54 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -133,8 +133,6 @@
 - **72** [[How does the peripheral nervous system regenerate after damage? Why is regeneration much more limited in the central nervous system?|72]]
     - Review (???)
 - **73** [[Beginning with Vernon Mountcastle, give three examples of columnar organization in different cortical areas.|73]]
-    - Review (???)
-- **74** [[What is the minimum wiring length principle, and what organizational features of the nervous system are hypothesized to arise from it?|74]]
     - Review (???)
 - **75** [[Is the frontal cortex organized hierarchically in a similar fashion to the visual cortex? More generally, what evidence is used to demonstrate hierarchy of brain areas?|75]]
     - Review (???)

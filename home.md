@@ -1,4 +1,4 @@
-##### **14**/**55**/**14**/**6** (complete/answered/partial/untouched)
+##### **15**/**54**/**14**/**6** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -181,7 +181,6 @@
 - **73** [[Beginning with Vernon Mountcastle, give three examples of columnar organization in different cortical areas.|73]]
     - Review (???)
 - **74** [[What is the minimum wiring length principle, and what organizational features of the nervous system are hypothesized to arise from it?|74]]
-    - Review (???)
 - **75** [[Is the frontal cortex organized hierarchically in a similar fashion to the visual cortex? More generally, what evidence is used to demonstrate hierarchy of brain areas?|75]]
     - Review (???)
 - **76** [[Name two brain areas thought to be involved in language. What roles they seem to play?|76]]
