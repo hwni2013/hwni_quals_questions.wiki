@@ -1,4 +1,4 @@
-##### 20 complete
+##### 22 complete
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -20,7 +20,9 @@
 
 ### III. Neuromodulation and Brain State
 
+- **56** [[Describe the differences between neural and endocrine signaling. What approaches could one apply to uncover neural circuits involved in hormonal regulation of a behavior versus neural control?|56]]
 - **57** [[What are the major physiological and cognitive/behavioral functions of the following neuromodulators: acetylcholine, dopamine, serotonin, noradrenaline?|57]]
+- **59** [[Choose your favorite two frequency bands of cortical oscillations (alpha, beta, gamma, delta, theta). What functions have been proposed to arise from them?|59]]
 - **60** [[What is spontaneous activity in the nervous system? Is it random? What does it arise from?|60]]
 
 ### IV. Attention and Executive Functions

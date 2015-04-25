@@ -1,4 +1,4 @@
-##### **20**/**49**/**14**/**6** (complete/answered/partial/untouched)
+##### **22**/**47**/**14**/**6** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -142,12 +142,10 @@
 - **55** [[How does neuronal activity alter gene expression? Describe one signaling pathway (and its key components) that transduces activity into transcriptional changes.|55]]
     - Review (???)
 - **56** [[Describe the differences between neural and endocrine signaling. What approaches could one apply to uncover neural circuits involved in hormonal regulation of a behavior versus neural control?|56]]
-    - Review (???)
 - **57** [[What are the major physiological and cognitive/behavioral functions of the following neuromodulators: acetylcholine, dopamine, serotonin, noradrenaline?|57]]
 - **58** [[What are the different types of sleep and their associated neural substrates? Describe current models for the functions of these different types of sleep.|58]]
     - Review (???)
 - **59** [[Choose your favorite two frequency bands of cortical oscillations (alpha, beta, gamma, delta, theta). What functions have been proposed to arise from them?|59]]
-    - Review (???)
 - **60** [[What is spontaneous activity in the nervous system? Is it random? What does it arise from?|60]]
 
 ### IX. Attention and Executive Functions
