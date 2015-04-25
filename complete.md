@@ -1,4 +1,4 @@
-##### 19 complete
+##### 20 complete
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -23,7 +23,11 @@
 - **57** [[What are the major physiological and cognitive/behavioral functions of the following neuromodulators: acetylcholine, dopamine, serotonin, noradrenaline?|57]]
 - **60** [[What is spontaneous activity in the nervous system? Is it random? What does it arise from?|60]]
 
-### IV. Anatomy and Organization
+### IV. Attention and Executive Functions
+
+- **66** [[Describe the roles believed to be played by (i) orbital frontal cortex and (ii) ventromedial prefrontal cortex in emotional processing, giving evidence from primate (human and/or non- human) neuroscience studies.|66]]
+
+### V. Anatomy and Organization
 
 - **68** [[What are the basic functions of glia and mechanisms of gliotransmission?|68]]
 - **70** [[What is the neuro-vascular unit? What are the components and regulation of blood-brain- barrier function? How does blood-brain-barrier function affect neural excitability?|70]]
@@ -32,7 +36,7 @@
 - **73** [[Beginning with Vernon Mountcastle, give three examples of columnar organization in different cortical areas.|73]]
 - **74** [[What is the minimum wiring length principle, and what organizational features of the nervous system are hypothesized to arise from it?|74]]
 
-### V. Tools and Methods
+### VI. Tools and Methods
 
 - **77** [[What is channelrhodopsin, what organism was it derived from, and how does it control activity in a neuron?|77]]
 - **78** [[What resources are available at the Allen Brain Atlas?|78]]

@@ -1,4 +1,4 @@
-##### 50 answered
+##### 49 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -116,8 +116,6 @@
 - **64** [[What is meant by the ‘value’ of a stimulus in decision-making, and how is this represented in the nervous system?|64]]
     - Review (???)
 - **65** [[How does the brain process rewards and punishments?|65]]
-    - Review (???)
-- **66** [[Describe the roles believed to be played by (i) orbital frontal cortex and (ii) ventromedial prefrontal cortex in emotional processing, giving evidence from primate (human and/or non- human) neuroscience studies.|66]]
     - Review (???)
 - **67** [[Is there a specialized neural system for processing social information? What is the evidence for and against such a hypothesis? (See: Adolphs 2003)|67]]
     - Review (???)
