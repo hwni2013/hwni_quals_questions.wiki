@@ -1,4 +1,4 @@
-##### **22**/**47**/**14**/**6** (complete/answered/partial/untouched)
+##### **22**/**47**/**15**/**5** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -132,6 +132,7 @@
     - Review (???)
 - **52** [[Describe how the receptive field of a visual cortical neuron is measured using reverse correlation or similar approaches. Qualitatively, how well does this description account for the response properties of a typical neuron in V1? V2? MT? IT?|52]]
     - Answer (???)
+    - qualitatively, how does the STA account for response properties of V1, V2, MT, and IT neurons
 - **53** [[A typical cortical neuron receives the vast majority of its synaptic input from other cortical neurons. If each input is roughly Poisson in its firing statistics, then what should the output statistics of the neuron resemble? If this model neuron's output is not Poisson, then propose some possible explanations for how it is that the output of cortical neurons are highly variable despite the many random inputs they receive.|53]]
     - Review (???)
 

@@ -1,4 +1,4 @@
-##### 6 unanswered
+##### 5 unanswered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -26,9 +26,4 @@
 - **33** [[Which mechanisms cause offspring from the same precursor cell to take on different cell fates?|33]]
     - Answer (???)
 - **35** [[How is the synapse at the vertebrate neuromuscular junction specified?|35]]
-    - Answer (???)
-
-### IV. Neural Networks and Coding
-
-- **52** [[Describe how the receptive field of a visual cortical neuron is measured using reverse correlation or similar approaches. Qualitatively, how well does this description account for the response properties of a typical neuron in V1? V2? MT? IT?|52]]
     - Answer (???)
