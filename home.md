@@ -1,4 +1,4 @@
-##### **17**/**52**/**14**/**6** (complete/answered/partial/untouched)
+##### **18**/**51**/**14**/**6** (complete/answered/partial/untouched)
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -175,7 +175,6 @@
     - Review (???)
 - **70** [[What is the neuro-vascular unit? What are the components and regulation of blood-brain- barrier function? How does blood-brain-barrier function affect neural excitability?|70]]
 - **71** [[Describe the major divisions and functions of the peripheral nervous system.|71]]
-    - Review (???)
 - **72** [[How does the peripheral nervous system regenerate after damage? Why is regeneration much more limited in the central nervous system?|72]]
 - **73** [[Beginning with Vernon Mountcastle, give three examples of columnar organization in different cortical areas.|73]]
 - **74** [[What is the minimum wiring length principle, and what organizational features of the nervous system are hypothesized to arise from it?|74]]
