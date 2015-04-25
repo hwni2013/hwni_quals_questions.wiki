@@ -1,4 +1,4 @@
-##### 51 answered
+##### 50 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -124,8 +124,6 @@
 
 ### X. Anatomy and Organization
 
-- **68** [[What are the basic functions of glia and mechanisms of gliotransmission?|68]]
-    - Review (???)
 - **69** [[Many genes are differentially expressed in only a subset of neurons. What are some functional consequences of this molecular specialization of neurons?|69]]
     - Review (???)
 - **75** [[Is the frontal cortex organized hierarchically in a similar fashion to the visual cortex? More generally, what evidence is used to demonstrate hierarchy of brain areas?|75]]

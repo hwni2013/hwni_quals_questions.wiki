@@ -1,4 +1,4 @@
-##### 18 complete
+##### 19 complete
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -25,6 +25,7 @@
 
 ### IV. Anatomy and Organization
 
+- **68** [[What are the basic functions of glia and mechanisms of gliotransmission?|68]]
 - **70** [[What is the neuro-vascular unit? What are the components and regulation of blood-brain- barrier function? How does blood-brain-barrier function affect neural excitability?|70]]
 - **71** [[Describe the major divisions and functions of the peripheral nervous system.|71]]
 - **72** [[How does the peripheral nervous system regenerate after damage? Why is regeneration much more limited in the central nervous system?|72]]
