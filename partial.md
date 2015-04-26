@@ -57,7 +57,6 @@
     - Answer (???)
 - **52** [[Describe how the receptive field of a visual cortical neuron is measured using reverse correlation or similar approaches. Qualitatively, how well does this description account for the response properties of a typical neuron in V1? V2? MT? IT?|52]]
     - Answer (???)
-    - qualitatively, how does the STA account for response properties of V1, V2, MT, and IT neurons
 
 ### VIII. Attention and Executive Functions
 
