@@ -1,4 +1,4 @@
-##### 47 answered
+##### 46 answered
 
 - [[all questions|home]]
 - [[complete (answered and reviewed) questions|complete]]
@@ -79,8 +79,6 @@
 - **43** [[What are the major structures and mechanisms that mediate fear conditioning and fear extinction? Is extinction a process of forgetting or learning? What is the evidence?|43]]
     - Review (???)
 - **44** [[What are place cells and grid cells, and where are they found? How do these cells implement Tolman’s idea of a cognitive map of space?|44]]
-    - Review (???)
-- **45** [[What is a Hopfield network (also known as an 'attractor neural network')? Explain the principle by which memories are stored in such networks.|45]]
     - Review (???)
 - **46** [[How you distinguish whether a difference in behavior between two ages is due to an innate developmental program versus learning?|46]]
     - Review (???)
